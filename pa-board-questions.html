@@ -536,26 +536,7 @@ a{text-decoration:none;color:inherit}
 </style>
 </head>
 <body>
-<div class="qb-gate-overlay" id="qb-gate-overlay">
-  <div class="qb-gate-card">
-    <div class="qb-gate-icon">🔒</div>
-    <div class="qb-gate-eyebrow">Bootcamp Access Required</div>
-    <h1>Board Question Bank</h1>
-    <p>100 PANCE-style questions with timed tests, tutor mode, adaptive review, and full analytics. Enter your access code to begin.</p>
-    <div class="qb-gate-error" id="qb-gate-error">❌ Incorrect code — check with your instructor</div>
-    <div class="qb-gate-input-row">
-      <input class="qb-gate-input" id="qb-gate-input" type="text" placeholder="ENTER CODE" maxlength="30"
-        onkeydown="if(event.key==='Enter') qbGateSubmit()">
-      <button class="qb-gate-btn" onclick="qbGateSubmit()">Unlock →</button>
-    </div>
-    <div class="qb-gate-divider">or</div>
-    <a class="qb-gate-enroll" href="https://paclinicalbootcamp.com/#contact">
-      Don't have a code? <b>Enroll in the bootcamp →</b>
-    </a>
-    <br>
-    <a class="qb-gate-back" href="index.html">← Back to homepage</a>
-  </div>
-</div>
+
 
 
 <!-- SENDING OVERLAY -->
@@ -1927,7 +1908,7 @@ updateSummary();
 
   function qbUnlock() {
     var overlay = document.getElementById('qb-gate-overlay');
-    if (overlay) overlay.classList.add('hidden');
+    if (overlay) overlay.classList.add('hidden');   /* gate removed — free access */
     document.body.style.overflow = '';
   }
 
@@ -1957,7 +1938,7 @@ updateSummary();
     if (localStorage.getItem(LS_KEY) === '1' || _params.get('admin') === '1') {
       document.addEventListener('DOMContentLoaded', qbUnlock);
     } else {
-      document.body.style.overflow = 'hidden';
+      /* free access: no scroll lock */
     }
   } catch(e) {}
 })();

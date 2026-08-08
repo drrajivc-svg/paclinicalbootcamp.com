@@ -472,7 +472,6 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
   <div class="ttl">A 12-module path — action potential to pacemaker</div>
 </div>
 <p style="color:var(--mid);max-width:72ch;margin:-4px 0 16px;font-size:14px;">Competency-based and progressive: foundational electrophysiology through advanced clinical pattern recognition, weighted toward the conditions where reading the tracing right changes what happens to the patient. Recommended training volume: ≥500 ECG interpretations (COCATS 4 Level I). Tap any part to expand.</p>
-<div class="ecg-preview"><div class="pv-t"><b>Preview.</b> Part 1 is open as a sample — the full 8-part syllabus, pearls, and Must-Know 23 are for enrolled bootcamp students.</div><button class="unlock-btn" onclick="openEGate()">Unlock full curriculum</button></div>
 <div class="curric">
 
   
@@ -5226,7 +5225,6 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
   <div class="ttl">High-Yield Pearls</div>
 </div>
 <p style="color:var(--mid);max-width:72ch;margin:-4px 0 16px;font-size:14px;">The reflex reads, the can't-miss moves, and the buzzword associations — the points-per-minute payoff of any ECG review, pulled into one place.</p>
-<div class="locked-note"><div><div class="lk-t">High-Yield Pearls are locked</div><div class="lk-s">Unlock with your bootcamp access code to view the reflex reads, can't-miss moves, and buzzword associations.</div></div><button class="unlock-btn" onclick="openEGate()">Unlock</button></div>
 <div class="hy-grid">
   <div class="hy">
     <div class="hy-h">Reflex reads</div><div class="hy-sub">…until proven otherwise</div>
@@ -5273,7 +5271,6 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
   <div class="ttl">The Must-Know 23</div>
 </div>
 <p style="color:var(--mid);max-width:72ch;margin:-4px 0 16px;font-size:14px;">The highest-priority patterns every PA/MD student must recognize on sight. The ones in red are the can't-miss, time-critical reads.</p>
-<div class="locked-note"><div><div class="lk-t">The Must-Know 23 is locked</div><div class="lk-s">Unlock with your bootcamp access code to view the full rapid-fire reference.</div></div><button class="unlock-btn" onclick="openEGate()">Unlock</button></div>
 <div class="mk-grid">
   <div class="mk"><span class="mk-n">01</span><div><div class="mk-t">Normal sinus rhythm</div><div class="mk-f">Rate 60–100, upright P in II, constant PR, 1:1</div></div></div>
   <div class="mk"><span class="mk-n">02</span><div><div class="mk-t">Sinus tachycardia</div><div class="mk-f">Rate &gt;100, normal P waves, gradual on/off</div></div></div>
@@ -6162,7 +6159,7 @@ if (window.speechSynthesis) window.speechSynthesis.onvoiceschanged = () => windo
 
 // ── CURRICULUM ACCORDION ──────────────────────────────────
 const ECG_ACCESS_CODE='bootcamp2026';
-let ECG_UNLOCKED=false; try{ ECG_UNLOCKED = localStorage.getItem('pa_ecg_unlocked')==='1'; }catch(e){}
+let ECG_UNLOCKED=false; try{ ECG_UNLOCKED = true;   /* free access */ }catch(e){}
 function applyEGate(){ document.body.classList.toggle('ecg-unlocked', ECG_UNLOCKED); }
 function openEGate(){ const o=document.getElementById('elock-overlay'); o.classList.add('show'); if(window.track)track('gate_viewed',{label:'ecg'}); setTimeout(()=>{const i=document.getElementById('elock-input'); if(i){i.value='';i.focus();}},40); }
 function closeEGate(){ document.getElementById('elock-overlay').classList.remove('show'); document.getElementById('elock-err').textContent=''; }
@@ -6199,15 +6196,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initEGate();
 });
 </script>
-<div class="elock-overlay" id="elock-overlay">
-  <div class="elock-card">
-    <h3>Unlock the full curriculum</h3>
-    <p>The complete 12-module syllabus, High-Yield Pearls, and the Must-Know 23 are available to enrolled bootcamp students. Enter your access code.</p>
-    <input id="elock-input" type="text" placeholder="Access code" autocomplete="off" autocapitalize="off" spellcheck="false"/>
-    <div class="elock-err" id="elock-err"></div>
-    <div class="row"><button class="elock-cancel" onclick="closeEGate()">Cancel</button><button class="elock-go" onclick="tryEUnlock()">Unlock</button></div>
-  </div>
-</div>
+
 <div id="figlb" class="figlb" aria-hidden="true"><button class="figlb-x" type="button" aria-label="Close infographic">×</button><img id="figlb-img" alt=""></div>
 <script>
 function ecgFigClose(){var lb=document.getElementById("figlb");lb.classList.remove("show");lb.setAttribute("aria-hidden","true");document.body.style.overflow="";document.getElementById("figlb-img").src="";}
