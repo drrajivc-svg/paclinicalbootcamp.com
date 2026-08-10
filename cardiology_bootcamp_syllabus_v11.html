@@ -975,164 +975,78 @@ body.pw-unlocked #pw-gate .pw-unlocked-banner {
   display: block !important;
 }
 
-/* ════ SECTION JUMP NAV — clickable topic index ════ */
-html { scroll-behavior: smooth; }
-.section-header, .topic-card, .ix { scroll-margin-top: 158px; }
-
+/* ════ SECTION JUMP NAV ════ */
 .jump-nav {
   position: sticky;
   top: 66px; /* sits directly below the 66px site nav */
   z-index: 150;
-  background: #fff;
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(8px);
   border-bottom: 2px solid var(--border, #E2E8F0);
   box-shadow: 0 2px 12px rgba(15,31,61,.06);
 }
 .jump-nav-inner {
-  position: relative;
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 24px;
-  height: 46px;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
 }
-.jump-eyebrow {
+.jump-nav-inner::-webkit-scrollbar { display: none; }
+
+.jump-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 14px;
+  height: 42px;
   font-family: 'DM Mono', monospace;
   font-size: 9px;
   font-weight: 700;
-  letter-spacing: .14em;
+  letter-spacing: .1em;
   text-transform: uppercase;
   color: var(--slate, #5b6b86);
+  text-decoration: none;
   white-space: nowrap;
-}
-.jump-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 7px 14px;
-  background: var(--ink, #0F1F3D);
-  border: none;
-  border-radius: 8px;
-  font-family: 'Sora', sans-serif;
-  font-size: 12.5px;
-  font-weight: 700;
-  color: #fff;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background .15s;
-}
-.jump-toggle:hover { background: #C8392B; }
-.jump-toggle .jc { font-size: 10px; transition: transform .18s; }
-.jump-toggle[aria-expanded="true"] .jc { transform: rotate(180deg); }
-.jump-step {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 30px; height: 30px;
-  border: 1.5px solid var(--border, #E2E8F0);
-  border-radius: 8px;
-  background: #fff;
-  color: var(--ink, #0F1F3D);
-  font-size: 14px;
-  font-weight: 700;
-  cursor: pointer;
+  border-bottom: 2.5px solid transparent;
   transition: all .15s;
+  flex-shrink: 0;
 }
-.jump-step:hover { border-color: #C8392B; color: #C8392B; }
-.jump-now {
-  margin-left: auto;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  min-width: 0;
-  font-family: 'DM Mono', monospace;
-  font-size: 10px;
-  letter-spacing: .04em;
-  color: var(--slate, #5b6b86);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.jump-link:hover {
+  color: var(--ink, #0F1F3D);
+  border-bottom-color: var(--ink, #0F1F3D);
 }
-.jump-now b { color: var(--ink, #0F1F3D); font-weight: 700; }
-.jump-now .jdot { width: 7px; height: 7px; border-radius: 50%; background: #C8392B; flex: none; }
+.jump-link.active {
+  color: var(--blue, #3b82f6);
+  border-bottom-color: var(--blue, #3b82f6);
+}
 
-/* Dropdown index panel */
-.jump-panel {
+/* Scroll arrow hints */
+.jump-nav-arrow {
   display: none;
   position: absolute;
-  top: 46px; left: 0; right: 0;
-  background: #fff;
-  border-bottom: 2px solid var(--border, #E2E8F0);
-  box-shadow: 0 18px 40px rgba(15,31,61,.16);
-  z-index: 160;
+  top: 0; bottom: 0;
+  width: 32px;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, rgba(255,255,255,0), rgba(255,255,255,.95));
+  z-index: 2;
 }
-.jump-panel.open { display: block; }
-.jump-panel-inner {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 20px 24px 22px;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px 28px;
-  max-height: 68vh;
-  overflow-y: auto;
-}
-.jump-group { min-width: 0; }
-.jump-group-label {
-  font-family: 'DM Mono', monospace;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: #C8392B;
-  padding: 0 0 8px 2px;
-  border-bottom: 1.5px solid var(--border, #E2E8F0);
-  margin-bottom: 6px;
-}
-.jump-item {
-  display: flex;
-  align-items: baseline;
-  gap: 9px;
-  padding: 7px 9px;
-  border-left: 2.5px solid transparent;
-  border-radius: 0 6px 6px 0;
-  font-family: 'Sora', sans-serif;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--ink, #0F1F3D);
-  text-decoration: none;
-  transition: all .13s;
-}
-.jump-item:hover { background: #F5F7FA; border-left-color: #C8392B; color: #C8392B; }
-.jump-item.active { background: #F5F7FA; border-left-color: #C8392B; color: #C8392B; }
-.jump-item .jn {
-  font-family: 'DM Mono', monospace;
-  font-size: 9.5px;
-  font-weight: 700;
-  color: var(--slate, #5b6b86);
-  flex: none;
-  min-width: 20px;
-}
-.jump-item.active .jn, .jump-item:hover .jn { color: #C8392B; }
-.jump-item.jump-sub { font-size: 12px; font-weight: 500; padding-left: 22px; }
+.jump-nav-arrow.right { right: 0; }
+.jump-nav-arrow.left  { left: 0; background: linear-gradient(to left, rgba(255,255,255,0), rgba(255,255,255,.95)); }
 
-@media (max-width: 900px) {
-  .jump-panel-inner { grid-template-columns: 1fr 1fr; }
-}
 @media (max-width: 768px) {
-  .section-header, .topic-card, .ix { scroll-margin-top: 150px; }
-  .jump-nav-inner { padding: 0 14px; gap: 7px; }
-  .jump-eyebrow, .jump-now { display: none; }
-  .jump-toggle { font-size: 12px; padding: 7px 12px; }
-  .jump-panel-inner { grid-template-columns: 1fr; padding: 16px 14px 18px; max-height: 72vh; }
-  .jump-item { font-size: 14px; padding: 9px; }
+  .jump-link { font-size: 8.5px; padding: 0 10px; }
 }
 
 /* ════ TIER FILTER NAV ════ */
 .tier-nav {
   position: sticky;
-  top: 112px; /* sits below site-nav (66px) + jump-nav (46px) */
+  top: 108px; /* sits below site-nav (66px) + jump-nav (42px) */
   z-index: 140;
   background: rgba(247,249,251,.97);
   backdrop-filter: blur(8px);
@@ -1351,6 +1265,73 @@ body:not(.pw-unlocked) .ix-gated .ix-lock{display:block;}
 .vcls-2a{background:#E8EEF6;color:#0B2545}
 .vcls-2b{background:#F4F6F8;color:#5A6472}
 .vcls-3{background:#C8102E;color:#fff}
+
+/* ── grouped jump-nav dropdowns ── */
+.jump-dd-btn {
+  display:inline-flex; align-items:center; gap:5px;
+  padding:0 11px; height:42px; flex:0 0 auto;
+  background:none; border:none; border-bottom:2px solid transparent; cursor:pointer;
+  font-family:'DM Mono',monospace; font-size:8.5px; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase;
+  color:var(--slate,#5b6b86); white-space:nowrap; transition:color .18s,border-color .18s;
+}
+.jump-dd-btn:hover { color:var(--ink,#0F1F3D); border-bottom-color:var(--ink,#0F1F3D); }
+.jump-dd-btn.open,.jump-dd-btn.active { color:var(--red,#C8102E); border-bottom-color:var(--red,#C8102E); }
+.jump-dd-caret { font-size:9px; transition:transform .2s; display:inline-block; }
+.jump-dd-btn.open .jump-dd-caret { transform:rotate(180deg); }
+.jump-menus { position:relative; z-index:400; }
+.jump-dd-menu {
+  display:none; position:fixed; z-index:400;
+  background:#fff; border:1.5px solid var(--border,#E2E8F0); border-radius:10px;
+  padding:6px; min-width:250px; max-width:min(340px,calc(100vw - 20px));
+  max-height:min(62vh,520px); overflow-y:auto;
+  box-shadow:0 18px 44px rgba(15,31,61,.18);
+}
+.jump-dd-menu.open { display:block; }
+.jump-dd-menu a {
+  display:flex; align-items:baseline; gap:9px;
+  padding:7px 10px; border-radius:7px;
+  font-family:var(--disp),'DM Sans',sans-serif; font-size:12.5px; line-height:1.35;
+  color:var(--slate,#5b6b86); text-decoration:none; transition:background .13s,color .13s;
+}
+.jump-dd-menu a:hover { background:var(--light,#F4F7FB); color:var(--ink,#0F1F3D); }
+.jump-dd-menu a.jump-dd-all {
+  font-family:'DM Mono',monospace; font-size:8.5px; font-weight:700;
+  letter-spacing:.1em; text-transform:uppercase; color:var(--red,#C8102E);
+  border-bottom:1px solid var(--border,#E2E8F0); border-radius:7px 7px 0 0;
+  margin-bottom:4px; padding-bottom:9px;
+}
+.jump-dd-menu a.jump-dd-all:hover { background:#FDF2F4; }
+.jdd-n {
+  flex:0 0 30px; font-family:'DM Mono',monospace; font-size:9px; font-weight:700;
+  color:var(--red,#C8102E); letter-spacing:.04em; padding-top:1px;
+}
+.jdd-t { flex:1 1 auto; }
+.jump-dd-btn { padding:0 9px; font-size:8px; }
+.jump-dd-menu { min-width:0; width:calc(100vw - 20px); max-width:none; }
+/* ════ SECTION JUMP NAV ════ */
+.jump-nav {
+  position: sticky;
+  top: 66px; /* sits directly below the 66px site nav */
+  z-index: 150;
+  background: rgba(255,255,255,.97);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 2px solid var(--border, #E2E8F0);
+  box-shadow: 0 2px 12px rgba(15,31,61,.06);
+}
+.jump-nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.jump-nav-inner::-webkit-scrollbar { display: none; }
 </style>
 </head>
 <body>
@@ -1388,59 +1369,103 @@ body:not(.pw-unlocked) .ix-gated .ix-lock{display:block;}
 
 <div class="jump-nav" id="jump-nav">
   <div class="jump-nav-inner">
-    <span class="jump-eyebrow">Syllabus Index</span>
-    <button class="jump-toggle" id="jump-toggle" aria-expanded="false" aria-controls="jump-panel" onclick="jumpToggle(event)">
-      All 16 Sections <span class="jc">&#9660;</span>
-    </button>
-    <button class="jump-step" id="jump-prev" title="Previous section" aria-label="Previous section" onclick="jumpStep(-1)">&#8249;</button>
-    <button class="jump-step" id="jump-next" title="Next section" aria-label="Next section" onclick="jumpStep(1)">&#8250;</button>
-    <span class="jump-now"><span class="jdot"></span>Now reading: <b id="jump-now-label">Top of syllabus</b></span>
-
-    <div class="jump-panel" id="jump-panel">
-      <div class="jump-panel-inner">
-
-        <div class="jump-group">
-          <div class="jump-group-label">Core Domains</div>
-          <a class="jump-item" href="#foundations"><span class="jn">01</span>Cardiology Foundations</a>
-          <a class="jump-item" href="#ischemic"><span class="jn">02</span>Ischemic Heart Disease</a>
-          <a class="jump-item" href="#arrhythmias"><span class="jn">03</span>Arrhythmias</a>
-          <a class="jump-item" href="#heartfailure"><span class="jn">04</span>Heart Failure</a>
-          <a class="jump-item" href="#valvular"><span class="jn">05</span>Valvular Disease</a>
-          <a class="jump-item jump-sub" href="#v1">Comparative overview</a>
-          <a class="jump-item jump-sub" href="#v2">Aortic stenosis</a>
-          <a class="jump-item jump-sub" href="#v3">Mitral stenosis</a>
-          <a class="jump-item jump-sub" href="#v4">Aortic regurgitation</a>
-          <a class="jump-item jump-sub" href="#v5">Mitral regurgitation</a>
-        </div>
-
-        <div class="jump-group">
-          <div class="jump-group-label">Core Domains (cont.)</div>
-          <a class="jump-item" href="#cardiomyopathy"><span class="jn">06</span>Cardiomyopathies</a>
-          <a class="jump-item" href="#htn"><span class="jn">07</span>Hypertension &amp; Emergencies</a>
-          <a class="jump-item" href="#endocarditis"><span class="jn">08</span>Infective Endocarditis</a>
-          <a class="jump-item" href="#pericard"><span class="jn">09</span>Pericardial Disease</a>
-          <a class="jump-item" href="#shock"><span class="jn">10</span>Shock States</a>
-          <a class="jump-item" href="#vascular"><span class="jn">11</span>Vascular Disease</a>
-        </div>
-
-        <div class="jump-group">
-          <div class="jump-group-label">Gap Topics &amp; Review</div>
-          <a class="jump-item" href="#gap-cardio"><span class="jn">&#9733;</span>Blueprint Gap Topics</a>
-          <a class="jump-item jump-sub" href="#lipids">Lipid disorders</a>
-          <a class="jump-item jump-sub" href="#chd">Congenital heart disease</a>
-          <a class="jump-item jump-sub" href="#restrictive-cmp">Restrictive &amp; stress CMP</a>
-          <a class="jump-item jump-sub" href="#sss-pvc">Sick sinus &amp; ectopy</a>
-          <a class="jump-item jump-sub" href="#orthostatic-htn">Orthostatic hypotension</a>
-          <a class="jump-item" href="#differentials"><span class="jn">D</span>Must-Know Differentials</a>
-          <a class="jump-item" href="#board-pearls"><span class="jn">E</span>Board Pearls by Domain</a>
-          <a class="jump-item" href="#pearls"><span class="jn">&#9889;</span>10 Rapid-Fire Pearls</a>
-          <a class="jump-item" href="#emergencies"><span class="jn">&#9873;</span>Don't-Miss Emergencies</a>
-        </div>
-
-      </div>
-    </div>
+    <button class="jump-dd-btn" type="button" data-jm="jm-0" aria-haspopup="true" aria-expanded="false">&#129505; Foundations<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-1" aria-haspopup="true" aria-expanded="false">&#10084;&#65039; Ischemic<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-2" aria-haspopup="true" aria-expanded="false">&#9889; Arrhythmias<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-3" aria-haspopup="true" aria-expanded="false">&#128167; HF &amp; Cardiomyopathy<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-4" aria-haspopup="true" aria-expanded="false">&#129658; Valvular<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-5" aria-haspopup="true" aria-expanded="false">&#128200; HTN &amp; Vascular<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-6" aria-haspopup="true" aria-expanded="false">&#129656; Pericardial &amp; Shock<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-7" aria-haspopup="true" aria-expanded="false">&#128218; Extended<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-8" aria-haspopup="true" aria-expanded="false">&#128256; Differentials<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-9" aria-haspopup="true" aria-expanded="false">&#128142; Board Pearls<span class="jump-dd-caret">&#9662;</span></button>
+    <button class="jump-dd-btn" type="button" data-jm="jm-10" aria-haspopup="true" aria-expanded="false">&#9889; Review<span class="jump-dd-caret">&#9662;</span></button>
   </div>
 </div>
+
+<div class="jump-menus" id="jump-menus">
+  <div class="jump-dd-menu" id="jm-0" role="menu">
+      <a class="jump-dd-all" href="#foundations">&#8615; Jump to section: Cardiology Foundations</a>
+      <a href="#f1"><span class="jdd-n">F-1</span><span class="jdd-t">Cardiac Physiology &amp; Hemodynamics</span></a>
+      <a href="#murmurs"><span class="jdd-n">F-3</span><span class="jdd-t">Murmurs — Systematic Approach</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-1" role="menu">
+      <a class="jump-dd-all" href="#ischemic">&#8615; Jump to section: Ischemic Heart Disease</a>
+      <a href="#c1"><span class="jdd-n">C-1</span><span class="jdd-t">Acute Coronary Syndrome</span></a>
+      <a href="#c2"><span class="jdd-n">C-2</span><span class="jdd-t">Stable Angina &amp; Vasospastic Angina</span></a>
+      <a href="#c3"><span class="jdd-n">C-3</span><span class="jdd-t">Cardiac Stress Testing — Selection &amp; Int</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-2" role="menu">
+      <a class="jump-dd-all" href="#arrhythmias">&#8615; Jump to section: Arrhythmias</a>
+      <a href="#a1"><span class="jdd-n">A-1</span><span class="jdd-t">Atrial Fibrillation &amp; Atrial Flutter</span></a>
+      <a href="#a2"><span class="jdd-n">A-2</span><span class="jdd-t">SVT &amp; Wide-Complex Tachycardia</span></a>
+      <a href="#a3"><span class="jdd-n">A-3</span><span class="jdd-t">Heart Blocks &amp; Pacing Indications</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-3" role="menu">
+      <a class="jump-dd-all" href="#heartfailure">&#8615; Jump to section: Heart Failure</a>
+      <a href="#h1"><span class="jdd-n">H-1</span><span class="jdd-t">Heart Failure — HFrEF &amp; HFpEF</span></a>
+      <a href="#cm1"><span class="jdd-n">CM-1</span><span class="jdd-t">Hypertrophic Cardiomyopathy (HCM)</span></a>
+      <a href="#cm2"><span class="jdd-n">CM-2</span><span class="jdd-t">Dilated &amp; Other Cardiomyopathies</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-4" role="menu">
+      <a class="jump-dd-all" href="#valvular">&#8615; Jump to section: Valvular Disease &amp; Endocarditis</a>
+      <a href="#v1"><span class="jdd-n">V-1</span><span class="jdd-t">Valvular Disease — The Big Four</span></a>
+      <a href="#v2"><span class="jdd-n">V-2</span><span class="jdd-t">Infective Endocarditis</span></a>
+      <a href="#v3"><span class="jdd-n">V-3</span><span class="jdd-t">Aortic Stenosis — Deep Dive</span></a>
+      <a href="#v4"><span class="jdd-n">V-4</span><span class="jdd-t">Mitral Stenosis — Deep Dive</span></a>
+      <a href="#v5"><span class="jdd-n">V-5</span><span class="jdd-t">Aortic Regurgitation — Deep Dive</span></a>
+      <a href="#v6"><span class="jdd-n">V-6</span><span class="jdd-t">Mitral Regurgitation — Deep Dive</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-5" role="menu">
+      <a class="jump-dd-all" href="#htn">&#8615; Jump to section: Hypertension</a>
+      <a href="#htn0a"><span class="jdd-n">HTN-0a</span><span class="jdd-t">Primary Hypertension — Classification, Risk </span></a>
+      <a href="#htn0b"><span class="jdd-n">HTN-0b</span><span class="jdd-t">Secondary Hypertension</span></a>
+      <a href="#htn0c"><span class="jdd-n">HTN-0c</span><span class="jdd-t">Resistant Hypertension &amp; Special Populat</span></a>
+      <a href="#htn1"><span class="jdd-n">HTN-1</span><span class="jdd-t">Hypertensive Emergency vs Urgency</span></a>
+      <a href="#vas1"><span class="jdd-n">VAS-1</span><span class="jdd-t">Aortic Dissection</span></a>
+      <a href="#vas2"><span class="jdd-n">VAS-2</span><span class="jdd-t">DVT &amp; Pulmonary Embolism</span></a>
+      <a href="#vas3"><span class="jdd-n">VAS-3</span><span class="jdd-t">Peripheral Artery Disease (PAD) &amp; AAA</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-6" role="menu">
+      <a class="jump-dd-all" href="#pericard">&#8615; Jump to section: Pericardial Disease</a>
+      <a href="#p1"><span class="jdd-n">P-1</span><span class="jdd-t">Pericarditis &amp; Cardiac Tamponade</span></a>
+      <a href="#p2"><span class="jdd-n">P-2</span><span class="jdd-t">Myocarditis</span></a>
+      <a href="#sh1"><span class="jdd-n">SH-1</span><span class="jdd-t">Shock — Classification, Hemodynamic Profiles</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-7" role="menu">
+      <a class="jump-dd-all" href="#gap-cardio">&#8615; Jump to section: Lipid Disorders · Congenital Heart Disea</a>
+      <a href="#lipids"><span class="jdd-n">C-4</span><span class="jdd-t">Lipid Disorders &amp; Dyslipidemia</span></a>
+      <a href="#chd"><span class="jdd-n">CHD-1</span><span class="jdd-t">Congenital Heart Disease</span></a>
+      <a href="#restrictive-cmp"><span class="jdd-n">CM-3</span><span class="jdd-t">Restrictive Cardiomyopathy &amp; Infiltrativ</span></a>
+      <a href="#sss-pvc"><span class="jdd-n">A-4</span><span class="jdd-t">Sick Sinus Syndrome, Junctional Rhythms &amp</span></a>
+      <a href="#orthostatic-htn"><span class="jdd-n">SYN-1</span><span class="jdd-t">Orthostatic Hypotension &amp; Vasovagal Sync</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-8" role="menu">
+      <a class="jump-dd-all" href="#differentials">&#8615; Jump to section: High-Yield Differentials &amp; Distingui</a>
+      <a href="#diff-chest-pain"><span class="jdd-n">D-1</span><span class="jdd-t">Acute Chest Pain — 8-Diagnosis Framework</span></a>
+      <a href="#diff-syncope"><span class="jdd-n">D-2</span><span class="jdd-t">Syncope — Cardiac vs Neurally Mediated vs Or</span></a>
+      <a href="#diff-dyspnea"><span class="jdd-n">D-3</span><span class="jdd-t">Acute Dyspnea — Cardiac vs Pulmonary vs Othe</span></a>
+      <a href="#diff-murmur"><span class="jdd-n">D-4</span><span class="jdd-t">Systolic Murmur Differential — Dynamic Maneu</span></a>
+      <a href="#diff-wide-complex"><span class="jdd-n">D-5</span><span class="jdd-t">Wide Complex Tachycardia — VT vs SVT with Ab</span></a>
+      <a href="#diff-shock"><span class="jdd-n">D-6</span><span class="jdd-t">Undifferentiated Shock — Bedside Differentia</span></a>
+      <a href="#diff-edema"><span class="jdd-n">D-7</span><span class="jdd-t">Lower Extremity Edema — Systemic vs Local</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-9" role="menu">
+      <a class="jump-dd-all" href="#board-pearls">&#8615; Jump to section: Board Pearls — Organized by Domain</a>
+      <a href="#pearls-cad"><span class="jdd-n">— Corona</span><span class="jdd-t">ACS, STEMI Equivalents &amp; Post-MI Managem</span></a>
+      <a href="#pearls-hf"><span class="jdd-n">— Heart </span><span class="jdd-t">HFrEF GDMT · Drug Selection · Contraindicati</span></a>
+      <a href="#pearls-arrhythmia"><span class="jdd-n">— Arrhyt</span><span class="jdd-t">AFib · Heart Blocks · VT/VF · WPW · TdP</span></a>
+      <a href="#pearls-valvular"><span class="jdd-n">— Valvul</span><span class="jdd-t">AS · MR · Endocarditis · HCM · Peripartum CM</span></a>
+      <a href="#pearls-htn-vasc"><span class="jdd-n">— HTN, P</span><span class="jdd-t">Hypertensive Emergency · Dissection · Tampon</span></a>
+      <a href="#pearls-pharm"><span class="jdd-n">— Cardio</span><span class="jdd-t">Contraindications · Drug Interactions · Preg</span></a>
+  </div>
+  <div class="jump-dd-menu" id="jm-10" role="menu">
+      <a class="jump-dd-all" href="#pearls">&#8615; Jump to section: 10 Rapid-Fire Clinical Pearls</a>
+      <a href="#pearls"><span class="jdd-n">&#167;</span><span class="jdd-t">10 Rapid-Fire Clinical Pearls</span></a>
+      <a href="#emergencies"><span class="jdd-n">&#167;</span><span class="jdd-t">10 &ldquo;Don&rsquo;t Miss&rdquo; Emergencies</span></a>
+  </div>
+</div>
+
 
 <div class="tier-nav" id="tier-nav">
   <div class="tier-nav-inner">
@@ -1465,14 +1490,14 @@ body:not(.pw-unlocked) .ix-gated .ix-lock{display:block;}
   <div class="hero-inner">
     <div class="hero-eyebrow">PANCE · PANRE · Board Prep Intensive</div>
     <h1 class="hero-title">PA Cardiology<br><span>Bootcamp Syllabus</span></h1>
-    <p class="hero-sub">Eleven clinical domains, <b>32 tiered board topics</b>, and <b>60 board-style questions</b> mapped to the PANCE and PANRE blueprint. Every domain opens with questions <b>before</b> the teaching content &mdash; you attempt first and read second, and each explanation unlocks only after you submit. <b>Module D</b> adds seven differential frameworks; <b>Module E</b> organizes the board pearls by domain.</p>
+    <p class="hero-sub">Complete Cardiology Bootcamp Syllabus — 10 clinical domains with Foundations, Ischemic HD, Arrhythmias, Heart Failure, Valvular Disease, HTN, Pericardial Disease, Cardiomyopathies, Shock States, and Vascular Disease — now with <b>Module D: Must-Know Differentials</b> (7 high-yield frameworks) and <b>Module E: Board Pearls</b> (domain-organized clinical decision points). Each of the <b>6 core PANCE topics</b> opens with <b>3 in-session board-style questions</b> (recognition &rarr; management &rarr; trap) plus <b>2 homework questions</b>.</p>
     <div class="hero-meta">
-      <div class="hm-chip"><span class="hm-num">11</span><span class="hm-label">Clinical Domains</span></div>
-      <div class="hm-chip"><span class="hm-num">32</span><span class="hm-label">Board Topics</span></div>
-      <div class="hm-chip"><span class="hm-num">60</span><span class="hm-label">Board-Style Questions</span></div>
-      <div class="hm-chip"><span class="hm-num">7</span><span class="hm-label">Differential Frameworks</span></div>
-      <div class="hm-chip"><span class="hm-num">6</span><span class="hm-label">Board Pearl Sets</span></div>
-      <div class="hm-chip"><span class="hm-num">10</span><span class="hm-label">Don't-Miss Emergencies</span></div>
+      <div class="hm-chip"><span class="hm-num">10</span><span class="hm-label">Clinical Domains</span></div>
+      <div class="hm-chip"><span class="hm-num">24</span><span class="hm-label">Board Topics</span></div>
+      <div class="hm-chip"><span class="hm-num">4</span><span class="hm-label">New Foundation Topics</span></div>
+      <div class="hm-chip"><span class="hm-num">2</span><span class="hm-label">New Modules Added</span></div>
+      <div class="hm-chip"><span class="hm-num">7</span><span class="hm-label">Must-Know Differentials</span></div>
+      <div class="hm-chip"><span class="hm-num">10</span><span class="hm-label">Don't Miss Emergencies</span></div>
     </div>
     <div class="hero-byline"><strong>Rajiv Choudhary, MD, MPH</strong></div>
   </div>
@@ -1487,6 +1512,24 @@ body:not(.pw-unlocked) .ix-gated .ix-lock{display:block;}
 </div>
 
 <div class="wrap">
+
+<!-- ══════════════════════════════════════════
+  SECTION 0: HOW TO USE
+══════════════════════════════════════════ -->
+<div class="section-header" id="how-to-use">
+  <div class="sh-tag">Before You Begin</div>
+  <div class="sh-title">How to Use This Syllabus</div>
+</div>
+
+<div style="background:white;border:1.5px solid var(--border);border-radius:10px;padding:24px 28px;margin-bottom:32px;">
+  <div class="sub-label sl-navy">Teaching Philosophy</div>
+  <ul class="bl">
+    <li>Teach the <b>exam through real medicine</b> — pattern recognition first, pharmacology second</li>
+    <li>Every topic follows the same 12-element structure so your brain builds predictable schema</li>
+    <li><b>Tier 1 topics</b> get full depth + vignette. <b>Tier 2</b> topics are targeted to the tested decision points.</li>
+    <li>Board traps are flagged everywhere — these are the distractors written to fool you</li>
+  </ul>
+</div>
 
 <!-- ══════════════════════════════════════════
   SECTION 1: CARDIOLOGY FOUNDATIONS
@@ -2905,7 +2948,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
 ══════════════════════════════════════════ -->
 <div class="section-header" id="valvular">
   <div class="sh-tag">Domain 5 · Valvular Disease</div>
-  <div class="sh-title">Valvular Disease</div>
+  <div class="sh-title">Valvular Disease &amp; Endocarditis</div>
 </div>
 
 <div class="ix">
@@ -2936,7 +2979,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Ventricular septal defect</b> &mdash; Incorrect. A VSD also produces a holosystolic murmur, but it is harsh and loudest at the <b>left lower sternal border</b>, often with a palpable thrill, and it does not radiate to the axilla.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Use the maneuvers to break ties: <b>inspiration</b> amplifies right-sided murmurs, <b>expiration</b> amplifies left-sided ones. <b>Handgrip</b> (increased afterload) makes MR and AR louder while making the HOCM murmur softer; <b>standing or Valsalva</b> does the reverse for HOCM.</div>
-            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, Comparative Overview &middot; see also Topic F-3</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, The Big Four &middot; see also Topic F-3</span></div>
           </div>
         </details>
       </div>
@@ -2964,7 +3007,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Balloon aortic valvuloplasty as the definitive treatment</b> &mdash; Incorrect. Valvuloplasty gives only transient relief in calcific adult aortic stenosis and carries a high restenosis rate. Its role is a bridge in the unstable patient or palliation &mdash; not definitive therapy. (Contrast <b>mitral</b> stenosis, where balloon valvuloplasty <i>is</i> definitive for suitable anatomy.)</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b><b>Symptomatic severe AS = replace the valve</b>, no matter how mild the symptoms sound. Also intervene in asymptomatic severe AS when the <b>LVEF drops below 50%</b> or the patient is already having other cardiac surgery.</div>
-            <div class="ix-where">Covered below under <span>Topic V-2 &mdash; Aortic Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, The Big Four</span></div>
           </div>
         </details>
       </div>
@@ -2992,7 +3035,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Refer for transcatheter edge-to-edge repair rather than surgery</b> &mdash; Incorrect. Transcatheter edge-to-edge repair is for patients at <b>prohibitive surgical risk</b>, or for secondary MR that persists on optimal medical therapy. This patient has primary degenerative MR and no stated surgical risk, so open repair remains the durable answer.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Two numbers decide surgery in asymptomatic severe primary MR: <b>LVEF 60% or below</b>, or <b>LVESD 40 mm or above</b>. Either one, on its own, is a Class I indication. Symptoms are also a Class I indication regardless of the numbers &mdash; so “asymptomatic with normal-looking EF” is never by itself a reason to keep waiting.</div>
-            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Mitral Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, The Big Four</span></div>
           </div>
         </details>
       </div>
@@ -3021,7 +3064,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Transesophageal echocardiogram</b> &mdash; Incorrect. TEE gives superb valve images but is invasive and unnecessary as a first study. TTE is what grades severity here; TEE is reserved for inadequate transthoracic windows or for pre-procedural planning.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>In aortic stenosis, the appearance of <b>any</b> symptom is the turning point in the natural history. Memorize the severe-AS numbers: <b>peak velocity 4 m/s or more, mean gradient 40 mmHg or more, valve area 1.0 cm² or less</b>.</div>
-            <div class="ix-where">Covered below under <span>Topic V-2 &mdash; Aortic Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, The Big Four</span></div>
           </div>
         </details>
       </div>
@@ -3049,7 +3092,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Tricuspid stenosis</b> &mdash; Incorrect. Tricuspid stenosis is rare, and its diastolic rumble is loudest at the <b>left lower sternal border</b> and increases with inspiration. It presents with right-sided congestion &mdash; JVD, ascites, hepatomegaly &mdash; not the pulmonary findings described.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Rheumatic mitral stenosis is one of the two settings that still demands <b>warfarin rather than a DOAC</b> when atrial fibrillation develops (the other is a mechanical valve). Definitive treatment for suitable anatomy is <b>percutaneous balloon mitral valvuloplasty</b>.</div>
-            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Mitral Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-1 &mdash; Valvular Disease, The Big Four</span></div>
           </div>
         </details>
       </div>
@@ -3060,15 +3103,13 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
     <div class="tc-tier">Tier 1</div>
     <div class="tc-main">
       <div class="tc-num">Topic V-1</div>
-      <div class="tc-title">Valvular Disease — Comparative Overview</div>
-      <div class="tc-subtitle">AS · AR · MS · MR · MVP · Prosthetic Valve Anticoagulation — orientation table for Topics V-2 through V-5</div>
+      <div class="tc-title">Valvular Disease — The Big Four</div>
+      <div class="tc-subtitle">AS · AR · MS · MR · MVP · Prosthetic Valve Anticoagulation</div>
     </div>
     <div class="tc-badges"><span class="badge badge-pance">★★★ PANCE Priority</span></div>
   </div>
   <div class="tc-body">
-
-    <div class="sub"><div class="sub-label sl-navy">How This Domain Is Built</div>
-    <p>Read this table first — it is the side-by-side map of the four lesions plus MVP, and it is how the exam frames a murmur question. Each lesion is then developed in full in the deep dives that follow: <b>V-2 Aortic Stenosis</b>, <b>V-3 Mitral Stenosis</b>, <b>V-4 Aortic Regurgitation</b>, <b>V-5 Mitral Regurgitation</b>. Prosthetic valve anticoagulation sits here because it cuts across all four.</p></div>
+    
 
     <table class="btable">
       <thead><tr><th>Valve Lesion</th><th>Murmur</th><th>Classic Findings</th><th>Key Traps</th></tr></thead>
@@ -3081,6 +3122,16 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
       </tbody>
     </table>
 
+    <div class="sub"><div class="sub-label sl-red">Aortic Stenosis — Full Detail (Most Tested Valvular Lesion)</div>
+    <ul class="bl">
+      <li><b>Etiology:</b> Calcific/degenerative (age &gt;65 — most common); Bicuspid AV (age &lt;65 — most common in younger); Rheumatic (rare in developed countries)</li>
+      <li><b>Severe AS echo criteria:</b> Valve area ≤1.0 cm², mean gradient ≥40 mmHg, aortic velocity ≥4.0 m/s</li>
+      <li><b>Survival post-symptom onset:</b> Angina = 5 years; Syncope = 3 years; Dyspnea/HF = 2 years</li>
+      <li><b>Asymptomatic severe AS:</b> Echo surveillance q6–12 months. Exercise stress testing may unmask symptoms.</li>
+      <li><b>Symptomatic severe AS = AVR (Class I).</b> SAVR for low surgical risk; TAVR now approved all risk categories.</li>
+      <li><b>No effective medical therapy</b> for severe AS — only AVR is definitive</li>
+    </ul></div>
+
     <div class="sub"><div class="sub-label sl-navy">Prosthetic Valve Anticoagulation</div>
     <table class="btable">
       <thead><tr><th>Valve Type</th><th>Anticoagulation</th><th>Target INR</th><th>Board Trap</th></tr></thead>
@@ -3092,6 +3143,70 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
     </table></div>
   </div>
 </div>
+
+<!-- TOPIC V2: Endocarditis -->
+<div class="topic-card tier-1" id="v2">
+  <div class="tc-header">
+    <div class="tc-tier">Tier 1</div>
+    <div class="tc-main">
+      <div class="tc-num">Topic V-2</div>
+      <div class="tc-title">Infective Endocarditis</div>
+      <div class="tc-subtitle">Duke Criteria · Organisms · Surgical Indications · Prophylaxis</div>
+    </div>
+    <div class="tc-badges"><span class="badge badge-pance">★★★ PANCE Priority</span></div>
+  </div>
+  <div class="tc-body">
+    
+
+    <div class="sub"><div class="sub-label sl-teal">Core Recognition Pattern</div>
+    <ul class="bl">
+      <li><b>Classic triad:</b> Fever + new/changing murmur + positive blood cultures</li>
+      <li><b>Peripheral signs:</b> Janeway lesions (painLESS, palmar/plantar, embolic), Osler nodes (painFUL, finger/toe, immune complex), Roth spots (retinal), splinter hemorrhages</li>
+    </ul></div>
+
+    <div class="sub"><div class="sub-label sl-navy">Organisms by Patient Type</div>
+    <table class="btable">
+      <thead><tr><th>Patient</th><th>Organism</th><th>Board Key</th></tr></thead>
+      <tbody>
+        <tr><td class="td-bold">Native valve, community</td><td>Streptococcus viridans (most common subacute)</td><td>Dental procedures → Strep viridans</td></tr>
+        <tr><td class="td-bold">IV drug user</td><td class="td-red">Staph aureus — RIGHT-SIDED (tricuspid)</td><td class="td-red">IVDU + bilateral cavitary lung lesions = septic emboli from tricuspid valve endocarditis</td></tr>
+        <tr><td class="td-bold">Prosthetic valve &lt;60 days</td><td>Staph epidermidis (CoNS)</td><td>Early prosthetic = CoNS or Staph aureus</td></tr>
+        <tr><td class="td-bold">GI/GU source</td><td>Enterococcus</td><td>GI/GU procedure history</td></tr>
+        <tr><td class="td-bold">Colon cancer patient</td><td class="td-red">Strep gallolyticus (bovis)</td><td class="td-red">Strep bovis IE = COLONOSCOPY (60% association with colorectal neoplasia)</td></tr>
+        <tr><td class="td-bold">Culture-negative IE</td><td>HACEK organisms (Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella)</td><td>Slow-growing; fastidious gram-negative rods; prolonged incubation needed</td></tr>
+      </tbody>
+    </table></div>
+
+    <div class="sub"><div class="sub-label sl-amber">Surgical Indications (Class I)</div>
+    <ul class="bl">
+      <li><b>Valve dysfunction causing HF</b> — most common surgical indication</li>
+      <li><b>Heart block, annular abscess, or fistula formation</b></li>
+      <li><b>Fungal IE</b> or highly resistant organisms</li>
+      <li><b>Persistent bacteremia/fever &gt;5–7 days</b> despite appropriate antibiotics</li>
+      <li><b>Large mobile vegetations &gt;10mm + embolic events</b></li>
+      <li><b>Prosthetic valve IE with relapsing infection or dehiscence</b></li>
+    </ul></div>
+
+    <div class="sub"><div class="sub-label sl-green">Endocarditis Prophylaxis — Only Highest-Risk</div>
+    <ul class="bl">
+      <li><b>Who needs it:</b> Prosthetic valves (including TAVR), prior IE, unrepaired cyanotic CHD, cardiac transplant with valvulopathy</li>
+      <li><b>What procedure:</b> Dental procedures involving gingival manipulation or oral mucosa perforation ONLY. NOT GI or GU procedures.</li>
+      <li><b>Drug:</b> Amoxicillin 2g PO 30–60 min before procedure. If penicillin-allergic: cephalexin 2g, azithromycin or clarithromycin 500mg, or doxycycline 100mg. <b>Clindamycin is no longer recommended</b> (2021 AHA update — <i>C. difficile</i> risk).</li>
+      <li><b>MVP without MR = no prophylaxis required</b></li>
+    </ul></div>
+
+    <div class="box box-red">
+      <div class="box-label">⚑ Board Traps — Endocarditis</div>
+      <ul class="box-items">
+        <li><b>Strep bovis/gallolyticus IE = colonoscopy always</b> — 60% colorectal neoplasia association</li>
+        <li><b>Blood cultures × 3 BEFORE antibiotics</b> — once antibiotics started, cultures become negative</li>
+        <li><b>Staph aureus is now the most common cause of IE overall</b> (surpassed Strep viridans due to IVDU and healthcare-associated exposure)</li>
+        <li><b>Prophylaxis NOT indicated for GI or GU procedures</b> — only dental with gingival manipulation</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
 
 <div class="ix">
       <div class="ix-bar"><span class="ix-kick">Deep dive check</span><span class="ix-ttl">Valvular Lesions &mdash; Intervention Thresholds</span><span class="ix-count">8 in-session &middot; 4 homework</span></div>
@@ -3121,7 +3236,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Perform right heart catheterization to measure pulmonary vascular resistance</b> &mdash; Incorrect. Pulmonary pressures may be useful later for risk assessment, but they do not resolve the question at hand, which is whether the stenosis is genuinely severe.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>When the valve area and the gradient disagree, <b>trust neither until you check the flow</b>. Low gradient plus low EF calls for dobutamine stress echo or a CT calcium score (&gt;1300 AU in women, &gt;2000 AU in men).</div>
-            <div class="ix-where">Covered below under <span>Topic V-2 &mdash; Aortic Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Aortic Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3149,7 +3264,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Referral for evaluation by a multidisciplinary heart valve team</b> &mdash; Incorrect. This is precisely what she needs. Symptomatic severe AS is a Class I indication for valve replacement, and the team decides between SAVR and TAVI.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Exertional syncope with a systolic murmur is a <b>stop sign for the treadmill</b>. Echocardiogram first, always. The same stem with an <i>asymptomatic</i> patient flips the answer, and exercise testing becomes appropriate.</div>
-            <div class="ix-where">Covered below under <span>Topic V-2 &mdash; Aortic Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Aortic Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3177,7 +3292,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Left ventricular systolic dysfunction from pressure overload</b> &mdash; Incorrect. In isolated mitral stenosis the <b>left ventricle is normal</b>. The obstruction sits upstream of it, so there is no pressure overload on the LV and no reason for systolic dysfunction.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b><b>Short snap, severe stenosis.</b> Remember which chamber is sick: in mitral stenosis the left atrium and lungs bear the burden while the left ventricle stays normal, which is why hemoptysis, atrial fibrillation, stroke, and hoarseness (Ortner syndrome) dominate the picture.</div>
-            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Mitral Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Mitral Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3205,7 +3320,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Low-dose rivaroxaban with aspirin for combined arterial and venous protection</b> &mdash; Incorrect. This is a vascular-protection regimen for stable atherosclerotic disease. It provides inadequate stroke prophylaxis in atrial fibrillation and uses the wrong drug class for rheumatic disease.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Two anticoagulation settings where <b>DOACs are wrong and warfarin is right</b>: rheumatic mitral stenosis and <b>any mechanical prosthetic valve</b>. Both appear repeatedly on the PANCE.</div>
-            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Mitral Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Mitral Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3233,7 +3348,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Beta-blockade has blunted the reflex tachycardia and bounding pulses</b> &mdash; Incorrect. He is tachycardic at 122/min, so no meaningful beta-blockade is present. The tachycardia is a compensatory response that is maintaining cardiac output.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b><b>Chronic AR has a wide pulse pressure; acute AR has a narrow one.</b> Expecting a water-hammer pulse in the acute setting is how a dissection gets missed. Sudden chest pain radiating to the back plus a new diastolic murmur plus pulmonary edema means imaging the aorta now.</div>
-            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Aortic Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Aortic Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3261,7 +3376,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Blood cultures followed by empiric intravenous antibiotics</b> &mdash; Incorrect. Essential in endocarditis and does not delay surgery. Obtain cultures first when feasible, then treat empirically.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Learn the two <b>harmful</b> reflexes in acute AR: <b>no balloon pump</b> and <b>no aggressive beta-blockade</b>. Contrast this with acute severe <i>mitral</i> regurgitation, where an IABP is a legitimate bridge to surgery.</div>
-            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Aortic Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Aortic Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3289,7 +3404,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Refer for transcatheter edge-to-edge repair rather than surgery</b> &mdash; Incorrect. TEER is reserved for patients at <b>high or prohibitive surgical risk</b>. He is a healthy 57-year-old who exercises daily and should have durable surgical repair.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>The MR numbers are <b>60 and 40</b>: LVEF &le;60% or LVESD &ge;40 mm. Compare the AR numbers, <b>55 and 50</b>: LVEF &le;55% or LVESD &gt;50 mm. In severe MR, a "normal" ejection fraction is abnormal.</div>
-            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Mitral Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-6 &mdash; Mitral Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3317,7 +3432,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Continue current therapy and reassess regurgitation severity in one year</b> &mdash; Incorrect. Unacceptable. He has NYHA class III symptoms on clearly inadequate therapy. Waiting a year without optimizing treatment abandons the intervention most likely to help.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Ask first: <b>primary or secondary?</b> Primary MR means fix the valve. Secondary MR means fix the ventricle, reassess, and only then consider TEER. Reversing the order is the single most common error on functional MR questions.</div>
-            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Mitral Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-6 &mdash; Mitral Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3346,7 +3461,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>The softer murmur indicates that left ventricular hypertrophy has resolved</b> &mdash; Incorrect. Hypertrophy does not resolve over the course of an admission, and murmur intensity does not measure wall thickness.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>In aortic stenosis, <b>loudness is the least reliable severity marker</b>. Trust the <b>late-peaking</b> quality, a <b>single or soft S2</b>, and a <b>delayed carotid upstroke</b> when it is present, then confirm with echocardiography.</div>
-            <div class="ix-where">Covered below under <span>Topic V-2 &mdash; Aortic Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Aortic Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3374,7 +3489,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Therapeutic anticoagulation with warfarin for stroke prophylaxis</b> &mdash; Incorrect. She is in sinus rhythm without prior embolism or documented thrombus, so there is no current indication. Warfarin is also teratogenic and generally avoided in pregnancy.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>Mitral stenosis is a <b>filling-time disease</b>. Anything that shortens diastole makes it worse: exercise, fever, anemia, pregnancy, and new atrial fibrillation. The therapeutic lever is almost always <b>slow the heart rate</b>.</div>
-            <div class="ix-where">Covered below under <span>Topic V-3 &mdash; Mitral Stenosis, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Mitral Stenosis, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3402,7 +3517,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Refer for combined valve and ascending aortic replacement based on the aortic diameter</b> &mdash; Incorrect. He needs valve surgery, but 42 mm alone does not meet the threshold for aortic replacement. Concomitant aortic surgery is generally considered at 45 mm or more with a bicuspid valve plus risk factors, or at 55 mm otherwise.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>For chronic severe AR the Class I triggers are <b>symptoms</b> or <b>LVEF &le;55%</b>. The Class IIa trigger is <b>LVESD &gt;50 mm</b>. Do not import the aortic stenosis threshold of LVEF &lt;50%, because AR is operated on earlier.</div>
-            <div class="ix-where">Covered below under <span>Topic V-4 &mdash; Aortic Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Aortic Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
@@ -3430,19 +3545,19 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
               <li><b>Post-infarction pericarditis with a large pericardial effusion</b> &mdash; Incorrect. Early post-infarction pericarditis causes positional pleuritic chest pain and a friction rub. It does not produce severe mitral regurgitation or flash pulmonary edema.</li>
             </ul>
             <div class="ix-bp"><b>Board pearl</b>A <b>soft murmur can mean catastrophic regurgitation</b>. Days 2 to 7 after an infarct with new pulmonary edema and shock should trigger an immediate echocardiogram and a surgical call. Chamber size is the tell: normal chambers mean the lesion is acute.</div>
-            <div class="ix-where">Covered below under <span>Topic V-5 &mdash; Mitral Regurgitation, Deep Dive</span></div>
+            <div class="ix-where">Covered below under <span>Topic V-6 &mdash; Mitral Regurgitation, Deep Dive</span></div>
           </div>
         </details>
       </div>
       </div>
 </div>
 
-<!-- TOPIC V-2: Aortic Stenosis — Deep Dive -->
-<div class="topic-card tier-1" id="v2">
+<!-- TOPIC V-3: Aortic Stenosis — Deep Dive -->
+<div class="topic-card tier-1" id="v3">
   <div class="tc-header">
     <div class="tc-tier">Tier 1</div>
     <div class="tc-main">
-      <div class="tc-num">Topic V-2</div>
+      <div class="tc-num">Topic V-3</div>
       <div class="tc-title">Aortic Stenosis — Deep Dive</div>
       <div class="tc-subtitle">Etiology by Age · Severity Criteria · Low-Flow/Low-Gradient · AVR Indications</div>
     </div>
@@ -3500,7 +3615,6 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
       <li><b>Uncontrolled hypertension underestimates severity</b> — repeat the study after blood pressure control.</li>
       <li><b>Low-flow / low-gradient AS:</b> when LVEF is reduced, a low gradient does <b>not</b> exclude severe AS. Use <b>dobutamine stress echo</b> to separate true-severe from pseudo-severe, and <b>CT aortic valve calcium score</b> (&gt;1300 AU women, &gt;2000 AU men) as a flow-independent confirmation.</li>
       <li><b>BNP &gt;3× upper limit of normal</b> in severe AS suggests decompensation.</li>
-      <li><b>Surveillance intervals when asymptomatic (TTE):</b> severe <b>every 6–12 months</b>; moderate (V 3.0–3.9 m/s) every 1–2 years; mild (V 2.0–2.9 m/s) every 3–5 years. <b>No effective medical therapy exists</b> — surveillance is the management until symptoms or LV dysfunction appear.</li>
       <li><b>Exercise testing:</b> <span class="td-red">contraindicated once symptomatic</span> (risk of syncope and arrest). It is useful <b>only</b> to unmask symptoms in the apparently asymptomatic patient, or to detect an abnormal BP response.</li>
     </ul></div>
 
@@ -3523,7 +3637,7 @@ Only 3 BBs work: "Can My Boss care?" = Carvedilol · Metoprolol succinate · Bis
         <tr><td class="vcls vcls-2a">IIa</td><td>Moderate AS (V 3.0–3.9 m/s or gradient 20–39 mmHg) in a patient already undergoing cardiac surgery for another indication.</td></tr>
       </tbody>
     </table>
-    <p class="pnote">🩺 <b>PANCE Pearl:</b> <b>SAVR vs TAVI</b> is shared decision-making weighing age, surgical risk, lifetime valve strategy, and anatomy — not a memorized cutoff. TAVI is now approved across <b>all surgical risk categories</b>. The ACC/AHA framing is by age and life expectancy: <b>&lt;65 years (or life expectancy &gt;20 years) favors SAVR</b>; <b>65–80 years is shared decision-making</b>; <b>&gt;80 years (or life expectancy &lt;10 years) favors TAVI</b>. European guidelines differ on LVEF thresholds and use age ≥65 as the bioprosthesis cutoff.</p></div>
+    <p class="pnote">🩺 <b>PANCE Pearl:</b> <b>SAVR vs TAVI</b> is shared decision-making weighing age, surgical risk, lifetime valve strategy, and anatomy — not a memorized cutoff. TAVI indications continue to expand across risk categories. European guidelines differ from U.S. guidelines on LVEF thresholds and use age ≥65 as the bioprosthesis cutoff.</p></div>
 
     <div class="box box-red">
       <div class="box-label">⚑ Board Traps — Aortic Stenosis</div>
@@ -3548,12 +3662,12 @@ Symptoms = surgery. Everything else = surveillance.</div></div>
   </div>
 </div>
 
-<!-- TOPIC V-3: Mitral Stenosis — Deep Dive -->
-<div class="topic-card tier-1" id="v3">
+<!-- TOPIC V-4: Mitral Stenosis — Deep Dive -->
+<div class="topic-card tier-1" id="v4">
   <div class="tc-header">
     <div class="tc-tier">Tier 1</div>
     <div class="tc-main">
-      <div class="tc-num">Topic V-3</div>
+      <div class="tc-num">Topic V-4</div>
       <div class="tc-title">Mitral Stenosis — Deep Dive</div>
       <div class="tc-subtitle">Rheumatic Etiology · Filling-Time Physiology · Warfarin · PMBC Indications</div>
     </div>
@@ -3650,12 +3764,12 @@ Big left atrium, normal left ventricle — hoarseness (Ortner), hemoptysis, AF, 
   </div>
 </div>
 
-<!-- TOPIC V-4: Aortic Regurgitation — Deep Dive -->
-<div class="topic-card tier-1" id="v4">
+<!-- TOPIC V-5: Aortic Regurgitation — Deep Dive -->
+<div class="topic-card tier-1" id="v5">
   <div class="tc-header">
     <div class="tc-tier">Tier 1</div>
     <div class="tc-main">
-      <div class="tc-num">Topic V-4</div>
+      <div class="tc-num">Topic V-5</div>
       <div class="tc-title">Aortic Regurgitation — Deep Dive</div>
       <div class="tc-subtitle">Valve vs Root · Acute vs Chronic · Eponyms · Surgical Thresholds · Aortopathy</div>
     </div>
@@ -3767,12 +3881,12 @@ AR surgery numbers: EF ≤55% (Class I) · LVESD &gt;50 mm (Class IIa)</div></di
   </div>
 </div>
 
-<!-- TOPIC V-5: Mitral Regurgitation — Deep Dive -->
-<div class="topic-card tier-1" id="v5">
+<!-- TOPIC V-6: Mitral Regurgitation — Deep Dive -->
+<div class="topic-card tier-1" id="v6">
   <div class="tc-header">
     <div class="tc-tier">Tier 1</div>
     <div class="tc-main">
-      <div class="tc-num">Topic V-5</div>
+      <div class="tc-num">Topic V-6</div>
       <div class="tc-title">Mitral Regurgitation — Deep Dive</div>
       <div class="tc-subtitle">Primary vs Secondary · Severity Criteria · TEER · Acute MR Post-MI</div>
     </div>
@@ -4519,82 +4633,10 @@ SAH: "Worst headache → CT first, treat second"</div></div>
 </div>
 
 <!-- ══════════════════════════════════════════
-  SECTION 8: INFECTIVE ENDOCARDITIS
-══════════════════════════════════════════ -->
-<div class="section-header" id="endocarditis">
-  <div class="sh-tag">Domain 8 · Infective Endocarditis</div>
-  <div class="sh-title">Infective Endocarditis</div>
-</div>
-
-<!-- TOPIC IE-1: Infective Endocarditis (moved here from Domain 5 — sits after HTN emergencies) -->
-<div class="topic-card tier-1" id="ie1">
-  <div class="tc-header">
-    <div class="tc-tier">Tier 1</div>
-    <div class="tc-main">
-      <div class="tc-num">Topic IE-1</div>
-      <div class="tc-title">Infective Endocarditis</div>
-      <div class="tc-subtitle">Duke Criteria · Organisms · Surgical Indications · Prophylaxis</div>
-    </div>
-    <div class="tc-badges"><span class="badge badge-pance">★★★ PANCE Priority</span></div>
-  </div>
-  <div class="tc-body">
-    
-
-    <div class="sub"><div class="sub-label sl-teal">Core Recognition Pattern</div>
-    <ul class="bl">
-      <li><b>Classic triad:</b> Fever + new/changing murmur + positive blood cultures</li>
-      <li><b>Peripheral signs:</b> Janeway lesions (painLESS, palmar/plantar, embolic), Osler nodes (painFUL, finger/toe, immune complex), Roth spots (retinal), splinter hemorrhages</li>
-    </ul></div>
-
-    <div class="sub"><div class="sub-label sl-navy">Organisms by Patient Type</div>
-    <table class="btable">
-      <thead><tr><th>Patient</th><th>Organism</th><th>Board Key</th></tr></thead>
-      <tbody>
-        <tr><td class="td-bold">Native valve, community</td><td>Streptococcus viridans (most common subacute)</td><td>Dental procedures → Strep viridans</td></tr>
-        <tr><td class="td-bold">IV drug user</td><td class="td-red">Staph aureus — RIGHT-SIDED (tricuspid)</td><td class="td-red">IVDU + bilateral cavitary lung lesions = septic emboli from tricuspid valve endocarditis</td></tr>
-        <tr><td class="td-bold">Prosthetic valve &lt;60 days</td><td>Staph epidermidis (CoNS)</td><td>Early prosthetic = CoNS or Staph aureus</td></tr>
-        <tr><td class="td-bold">GI/GU source</td><td>Enterococcus</td><td>GI/GU procedure history</td></tr>
-        <tr><td class="td-bold">Colon cancer patient</td><td class="td-red">Strep gallolyticus (bovis)</td><td class="td-red">Strep bovis IE = COLONOSCOPY (60% association with colorectal neoplasia)</td></tr>
-        <tr><td class="td-bold">Culture-negative IE</td><td>HACEK organisms (Haemophilus, Aggregatibacter, Cardiobacterium, Eikenella, Kingella)</td><td>Slow-growing; fastidious gram-negative rods; prolonged incubation needed</td></tr>
-      </tbody>
-    </table></div>
-
-    <div class="sub"><div class="sub-label sl-amber">Surgical Indications (Class I)</div>
-    <ul class="bl">
-      <li><b>Valve dysfunction causing HF</b> — most common surgical indication</li>
-      <li><b>Heart block, annular abscess, or fistula formation</b></li>
-      <li><b>Fungal IE</b> or highly resistant organisms</li>
-      <li><b>Persistent bacteremia/fever &gt;5–7 days</b> despite appropriate antibiotics</li>
-      <li><b>Large mobile vegetations &gt;10mm + embolic events</b></li>
-      <li><b>Prosthetic valve IE with relapsing infection or dehiscence</b></li>
-    </ul></div>
-
-    <div class="sub"><div class="sub-label sl-green">Endocarditis Prophylaxis — Only Highest-Risk</div>
-    <ul class="bl">
-      <li><b>Who needs it:</b> Prosthetic valves (including TAVR), prior IE, unrepaired cyanotic CHD, cardiac transplant with valvulopathy</li>
-      <li><b>What procedure:</b> Dental procedures involving gingival manipulation or oral mucosa perforation ONLY. NOT GI or GU procedures.</li>
-      <li><b>Drug:</b> Amoxicillin 2g PO 30–60 min before procedure. If penicillin-allergic: cephalexin 2g, azithromycin or clarithromycin 500mg, or doxycycline 100mg. <b>Clindamycin is no longer recommended</b> (2021 AHA update — <i>C. difficile</i> risk).</li>
-      <li><b>MVP without MR = no prophylaxis required</b></li>
-    </ul></div>
-
-    <div class="box box-red">
-      <div class="box-label">⚑ Board Traps — Endocarditis</div>
-      <ul class="box-items">
-        <li><b>Strep bovis/gallolyticus IE = colonoscopy always</b> — 60% colorectal neoplasia association</li>
-        <li><b>Blood cultures × 3 BEFORE antibiotics</b> — once antibiotics started, cultures become negative</li>
-        <li><b>Staph aureus is now the most common cause of IE overall</b> (surpassed Strep viridans due to IVDU and healthcare-associated exposure)</li>
-        <li><b>Prophylaxis NOT indicated for GI or GU procedures</b> — only dental with gingival manipulation</li>
-      </ul>
-    </div>
-  </div>
-</div>
-
-
-<!-- ══════════════════════════════════════════
-  SECTION 9: PERICARDITIS/MYOCARDITIS
+  SECTION 8: ENDO/PERICARDITIS/MYOCARDITIS
 ══════════════════════════════════════════ -->
 <div class="section-header" id="pericard">
-  <div class="sh-tag">Domain 9 · Pericardial Disease</div>
+  <div class="sh-tag">Domain 8 · Pericardial Disease</div>
   <div class="sh-title">Pericardial Disease</div>
 </div>
 
@@ -4783,10 +4825,10 @@ SAH: "Worst headache → CT first, treat second"</div></div>
 </div>
 
 <!-- ══════════════════════════════════════════
-  SECTION 10: SHOCK STATES
+  SECTION 9: SHOCK STATES
 ══════════════════════════════════════════ -->
 <div class="section-header" id="shock">
-  <div class="sh-tag">Domain 10 · Shock States</div>
+  <div class="sh-tag">Domain 9 · Shock States</div>
   <div class="sh-title">Shock States</div>
 </div>
 
@@ -4947,10 +4989,10 @@ Hemodynamic profiles: "↓ CVP + ↓ PCWP = empty (hypovolemic). ↑ CVP + ↑ P
 </div>
 
 <!-- ══════════════════════════════════════════
-  SECTION 11: VASCULAR
+  SECTION 10: VASCULAR
 ══════════════════════════════════════════ -->
 <div class="section-header" id="vascular">
-  <div class="sh-tag">Domain 11 · Vascular Disease</div>
+  <div class="sh-tag">Domain 10 · Vascular Disease</div>
   <div class="sh-title">Vascular Disease</div>
 </div>
 
@@ -7356,93 +7398,6 @@ if (window.speechSynthesis) {
 
 
 <script>
-/* ── Syllabus index nav: dropdown panel, prev/next, scroll spy ── */
-(function () {
-  var panel, toggle, links, targets, nowLabel;
-
-  function init() {
-    panel    = document.getElementById('jump-panel');
-    toggle   = document.getElementById('jump-toggle');
-    nowLabel = document.getElementById('jump-now-label');
-    if (!panel) return;
-    links = Array.prototype.slice.call(panel.querySelectorAll('a[href^="#"]'));
-    targets = links.map(function (a) {
-      return { link: a, el: document.getElementById(a.getAttribute('href').slice(1)) };
-    }).filter(function (t) { return t.el; });
-    targets.sort(function (a, b) {
-      return a.el.getBoundingClientRect().top - b.el.getBoundingClientRect().top;
-    });
-    links.forEach(function (a) {
-      a.addEventListener('click', function () { closePanel(); });
-    });
-    document.addEventListener('click', function (e) {
-      if (!panel.classList.contains('open')) return;
-      if (panel.contains(e.target) || (toggle && toggle.contains(e.target))) return;
-      closePanel();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closePanel();
-    });
-    var raf = null;
-    window.addEventListener('scroll', function () {
-      if (raf) return;
-      raf = requestAnimationFrame(function () { raf = null; spy(); });
-    }, { passive: true });
-    spy();
-  }
-
-  function closePanel() {
-    if (!panel) return;
-    panel.classList.remove('open');
-    if (toggle) toggle.setAttribute('aria-expanded', 'false');
-  }
-
-  window.jumpToggle = function (e) {
-    if (e) e.stopPropagation();
-    if (!panel) return;
-    var open = panel.classList.toggle('open');
-    if (toggle) toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  };
-
-  /* index of the section currently at/above the sticky header stack */
-  function currentIndex() {
-    var line = 170, idx = -1;
-    for (var i = 0; i < targets.length; i++) {
-      if (targets[i].el.getBoundingClientRect().top <= line) idx = i; else break;
-    }
-    return idx;
-  }
-
-  function spy() {
-    if (!targets || !targets.length) return;
-    var idx = currentIndex();
-    links.forEach(function (a) { a.classList.remove('active'); });
-    if (idx >= 0) {
-      targets[idx].link.classList.add('active');
-      if (nowLabel) nowLabel.textContent = targets[idx].link.textContent.replace(/\s+/g, ' ').trim();
-    } else if (nowLabel) {
-      nowLabel.textContent = 'Top of syllabus';
-    }
-  }
-
-  window.jumpStep = function (dir) {
-    if (!targets || !targets.length) return;
-    var idx = currentIndex();
-    var next = idx + dir;
-    if (next < 0) { window.scrollTo({ top: 0, behavior: 'smooth' }); return; }
-    if (next > targets.length - 1) next = targets.length - 1;
-    var el = targets[next].el;
-    var top = el.getBoundingClientRect().top + window.pageYOffset - 158;
-    window.scrollTo({ top: top, behavior: 'smooth' });
-    closePanel();
-  };
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else { init(); }
-})();
-</script>
-<script>
 function siteNavToggle(btn) {
   var links = document.getElementById('site-nav-links');
   var open = links.classList.toggle('site-open');
@@ -8682,5 +8637,95 @@ window.IX_LIVE = {
 })();
 </script>
 
+<script>
+
+/* Grouped jump-nav dropdowns. Menus live outside .jump-nav so the sticky bar's
+   overflow-x and backdrop-filter cannot clip them; they are positioned on open. */
+(function () {
+  var bar = document.getElementById('jump-nav');
+  var host = document.getElementById('jump-menus');
+  if (!bar || !host) return;
+  var btns = [].slice.call(bar.querySelectorAll('.jump-dd-btn'));
+  var openBtn = null;
+
+  function menuFor(btn) { return document.getElementById(btn.getAttribute('data-jm')); }
+
+  function place(btn, menu) {
+    var r = btn.getBoundingClientRect();
+    menu.style.top = (r.bottom + 6) + 'px';
+    menu.style.left = '0px';
+    var w = menu.offsetWidth;
+    var pad = 10;
+    var left = Math.min(Math.max(pad, r.left), window.innerWidth - w - pad);
+    menu.style.left = Math.max(pad, left) + 'px';
+  }
+
+  function closeAll() {
+    btns.forEach(function (b) {
+      b.classList.remove('open');
+      b.setAttribute('aria-expanded', 'false');
+      var m = menuFor(b); if (m) m.classList.remove('open');
+    });
+    openBtn = null;
+  }
+
+  function open(btn) {
+    var menu = menuFor(btn);
+    if (!menu) return;
+    closeAll();
+    menu.classList.add('open');
+    btn.classList.add('open');
+    btn.setAttribute('aria-expanded', 'true');
+    place(btn, menu);
+    openBtn = btn;
+  }
+
+  btns.forEach(function (btn) {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      if (openBtn === btn) { closeAll(); } else { open(btn); }
+    });
+  });
+
+  host.addEventListener('click', function (e) {
+    if (e.target.closest('a')) closeAll();
+  });
+
+  document.addEventListener('click', function (e) {
+    if (openBtn && !e.target.closest('.jump-dd-btn') && !e.target.closest('.jump-dd-menu')) closeAll();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && openBtn) { var b = openBtn; closeAll(); b.focus(); }
+  });
+  window.addEventListener('resize', closeAll);
+  window.addEventListener('scroll', function () {
+    if (openBtn) place(openBtn, menuFor(openBtn));
+  }, { passive: true });
+
+  /* highlight the group covering the section currently in view */
+  var map = [];
+  btns.forEach(function (btn) {
+    var m = menuFor(btn); if (!m) return;
+    [].slice.call(m.querySelectorAll('a[href^="#"]')).forEach(function (a) {
+      var el = document.getElementById(a.getAttribute('href').slice(1));
+      if (el) map.push({ el: el, btn: btn });
+    });
+  });
+  function mark() {
+    var y = window.scrollY + 150, cur = null;
+    for (var i = 0; i < map.length; i++) {
+      if (map[i].el.getBoundingClientRect().top + window.scrollY <= y) cur = map[i].btn;
+    }
+    btns.forEach(function (b) { b.classList.toggle('active', b === cur); });
+  }
+  var tick = false;
+  window.addEventListener('scroll', function () {
+    if (tick) return; tick = true;
+    requestAnimationFrame(function () { mark(); tick = false; });
+  }, { passive: true });
+  mark();
+})();
+
+</script>
 </body>
 </html>
