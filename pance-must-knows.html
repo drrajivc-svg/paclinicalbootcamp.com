@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The 20 Must-Knows Before Your PANCE · PA Clinical Bootcamp</title>
+<meta name="description" content="The 20 highest-yield clinical rules per organ system, one page each — the night-before review from the PA Clinical Bootcamp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-900:#0B172E; --navy-850:#0F1F3D; --navy-800:#13294a; --navy-700:#1a3058; --navy-600:#234072;
+  --card-line:rgba(255,255,255,.10); --card-fill:rgba(255,255,255,.05);
+  --blue:#3b82f6; --blue-lt:#60a5fa; --blue-deep:#2563eb;
+  --white:#fff; --ink:#0F1F3D; --ink-soft:#33425d; --slate:#5b6b86; --mist:#aebbd2; --mist-dim:#8294b5;
+  --paper:#ffffff; --paper-2:#F7F9FC; --line:#E2E8F0; --line-2:#eef2f9;
+  --green:#1A6B3A; --amber:#B87333; --red:#C8392B;
+  --disp:'Sora',system-ui,sans-serif; --body:'DM Sans',system-ui,sans-serif; --mono:'DM Mono',ui-monospace,monospace;
+  --r:18px; --r-sm:12px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--body);font-weight:400;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--disp);font-weight:800;line-height:1.05;letter-spacing:-.6px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.eyebrow{font-family:var(--mono);font-weight:400;font-size:11.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--blue)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:var(--disp);font-weight:700;font-size:14.5px;letter-spacing:.2px;border-radius:12px;padding:14px 26px;cursor:pointer;transition:.18s;border:2px solid transparent}
+.btn.blue{background:var(--blue);color:#fff}
+.btn.blue:hover{background:var(--blue-deep);transform:translateY(-2px)}
+.btn.ghost{border-color:rgba(255,255,255,.22);color:#fff;background:transparent}
+.btn.ghost:hover{border-color:var(--blue-lt);background:rgba(82,133,236,.14)}
+.btn.ghost-dark{border-color:var(--line);color:var(--blue-deep);background:transparent}
+.btn.ghost-dark:hover{border-color:var(--blue);background:rgba(82,133,236,.06)}
+.btn:focus-visible{outline:3px solid var(--blue-lt);outline-offset:2px}
+.btn .arr{font-size:16px;transition:.18s}.btn:hover .arr{transform:translateX(3px)}
+/* nav */
+.nav{position:sticky;top:0;z-index:60;background:rgba(13,24,48,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:11px}
+.brand svg{width:30px;height:30px;flex:none}
+.brand .t{font-family:var(--disp);font-weight:800;font-size:19px;color:#fff;letter-spacing:-.3px}
+.brand .t b{color:var(--blue-lt)}
+.nav-links{display:flex;align-items:center;gap:23px}
+.nav-links a{font-family:var(--disp);font-weight:600;font-size:13.5px;color:var(--mist);transition:.18s}
+.nav-links a:hover{color:#fff}
+.nav-links .btn{padding:9px 17px;font-size:13px}
+/* hero */
+.hero{position:relative;background:linear-gradient(168deg,var(--navy-700),var(--navy-900) 86%);color:#fff;padding:84px 0 0;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 56% 48% at 80% 6%,rgba(82,133,236,.24),transparent 60%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero .topline{display:inline-block;border:1px solid rgba(255,255,255,.16);border-radius:8px;padding:8px 14px;margin-bottom:26px}
+.hero .topline .eyebrow{color:var(--mist);font-size:11px}
+.hero h1{font-size:clamp(40px,6.6vw,74px);color:#fff;letter-spacing:-1.6px;max-width:16ch}
+.hero h1 .b{color:var(--blue-lt)}
+.hero .lede{font-family:var(--body);font-size:clamp(16px,2vw,19px);color:var(--mist);max-width:54ch;margin-top:22px;line-height:1.55}
+.hero-cta{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:54px;padding-bottom:66px}
+.tile{background:var(--card-fill);border:1px solid var(--card-line);border-radius:var(--r);padding:22px}
+.tile .num{font-family:var(--disp);font-weight:800;font-size:30px;color:#fff;line-height:1;letter-spacing:-.5px}
+.tile .lbl{font-family:var(--mono);font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:var(--mist-dim);margin-top:11px}
+.ekg{position:absolute;left:0;right:0;bottom:0;width:100%;height:54px;opacity:.5}
+/* sections */
+.section{padding:84px 0}
+.section.alt{background:var(--paper-2)}
+.section-head{max-width:64ch;margin-bottom:8px}
+.section-head .eyebrow{display:block;margin-bottom:13px}
+.section-head h2{font-size:clamp(30px,4.4vw,46px);color:var(--ink);letter-spacing:-1px}
+.section-head p{color:var(--slate);font-size:16.5px;margin-top:15px;max-width:58ch}
+/* about */
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:48px;align-items:center}
+.portrait{position:relative;border-radius:var(--r);overflow:hidden;background:linear-gradient(160deg,var(--navy-700),var(--navy-900));aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;border:1px solid var(--line)}
+.portrait .ph{text-align:center;color:var(--mist-dim);font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;padding:20px}
+.portrait .ph svg{width:54px;height:54px;margin-bottom:14px;opacity:.5}
+.portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.about-body h2{font-size:clamp(26px,3.6vw,38px);color:var(--ink);letter-spacing:-.8px}
+.about-body .lead{font-size:18px;color:var(--ink-soft);margin:16px 0;font-weight:500}
+.about-body p{color:var(--slate);font-size:15.5px;margin-bottom:14px}
+.credo{margin-top:26px;padding:4px 0 4px 22px;border-left:3px solid var(--blue);font-family:var(--disp);font-weight:600;font-size:clamp(20px,2.4vw,27px);line-height:1.26;color:var(--ink);letter-spacing:-.4px;max-width:30ch}
+.sig{margin-top:24px;font-family:var(--disp);font-weight:700;font-size:19px;color:var(--ink)}
+.sig span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;color:var(--mist-dim);text-transform:uppercase;margin-top:5px}
+/* method */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.section.alt .step{background:#fff}
+.step .badge{width:44px;height:44px;border-radius:50%;background:var(--navy-700);color:#fff;font-family:var(--disp);font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.step h3{font-size:23px;color:var(--ink);margin-bottom:8px}
+.step p{color:var(--slate);font-size:14.5px}
+.step .tie{margin-top:13px;font-family:var(--mono);font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--blue)}
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;transition:.18s}
+.svc:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 24px 50px -34px rgba(36,58,99,.5)}
+.svc.flag{background:linear-gradient(165deg,var(--navy-700),var(--navy-900));border-color:transparent;color:#fff}
+.svc .ic{width:46px;height:46px;border-radius:13px;background:rgba(82,133,236,.1);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:var(--blue)}
+.svc.flag .ic{background:rgba(255,255,255,.1);color:var(--blue-lt)}
+.svc .for{font-family:var(--mono);font-size:10px;letter-spacing:1.3px;text-transform:uppercase;color:var(--mist-dim);margin-bottom:8px}
+.svc.flag .for{color:var(--blue-lt)}
+.svc h3{font-size:23px;color:var(--ink);margin-bottom:9px}
+.svc.flag h3{color:#fff}
+.svc p{color:var(--slate);font-size:14.5px;flex:1}
+.svc.flag p{color:var(--mist)}
+.svc .go{margin-top:18px;font-family:var(--disp);font-weight:700;font-size:14px;color:var(--blue-deep);display:inline-flex;align-items:center;gap:7px}
+.svc.flag .go{color:var(--blue-lt)}
+.svc .go .arr{transition:.18s}.svc:hover .go .arr{transform:translateX(3px)}
+.svc .tag{position:absolute;top:18px;right:18px;font-family:var(--mono);font-size:9px;letter-spacing:1px;text-transform:uppercase;background:var(--blue);color:#fff;padding:4px 9px;border-radius:20px}
+.svc{position:relative}
+/* tools */
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:42px}
+.tool{display:flex;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:.18s;align-items:flex-start}
+.tool:hover{border-color:var(--blue);box-shadow:0 24px 50px -34px rgba(36,58,99,.45)}
+.tool .ti{flex:none;width:52px;height:52px;border-radius:14px;background:var(--navy-700);display:flex;align-items:center;justify-content:center;color:var(--blue-lt)}
+.tool h3{font-size:21px;color:var(--ink);margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.tool .free{font-family:var(--mono);font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--green);border:1px solid rgba(55,194,106,.4);border-radius:12px;padding:3px 8px}
+.tool p{color:var(--slate);font-size:14px}
+.tool .go{margin-top:12px;font-family:var(--disp);font-weight:700;font-size:13.5px;color:var(--blue-deep);display:inline-flex;gap:7px;align-items:center}
+.tool .go .arr{transition:.18s}.tool:hover .go .arr{transform:translateX(3px)}
+/* insights */
+.post-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.18s;display:flex;flex-direction:column}
+.post:hover{border-color:var(--blue);transform:translateY(-3px);box-shadow:0 24px 50px -34px rgba(36,58,99,.45)}
+.post .top{height:8px;background:linear-gradient(90deg,var(--blue),var(--blue-lt))}
+.post .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.post .cat{font-family:var(--mono);font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
+.post h3{font-size:20px;color:var(--ink);margin-bottom:9px;line-height:1.2}
+.post p{color:var(--slate);font-size:14px;flex:1}
+.post .read{margin-top:15px;font-family:var(--mono);font-size:10.5px;letter-spacing:.5px;text-transform:uppercase;color:var(--mist-dim)}
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:42px}
+.quote{background:var(--paper-2);border:1px solid var(--line);border-radius:var(--r);padding:28px;position:relative}
+.quote .mark{font-family:var(--disp);font-weight:800;font-size:54px;color:var(--blue);opacity:.18;line-height:.6;height:24px}
+.quote p{color:var(--ink-soft);font-size:15px;font-style:italic;margin:8px 0 18px}
+.quote .who{font-family:var(--disp);font-weight:700;font-size:14px;color:var(--ink)}
+.quote .who span{display:block;font-family:var(--mono);font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--mist-dim);font-style:normal;margin-top:3px}
+.ph-note{font-family:var(--mono);font-size:10px;letter-spacing:.5px;text-transform:uppercase;color:var(--amber);margin-top:18px;text-align:center}
+/* contact band */
+.band{background:linear-gradient(160deg,var(--navy-700),var(--navy-900));color:#fff}
+.band .wrap{padding:80px 24px}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.band .eyebrow{color:var(--blue-lt)}
+.band h2{font-size:clamp(32px,4.6vw,48px);color:#fff;margin-top:13px;letter-spacing:-1px}
+.band p{color:var(--mist);font-size:16.5px;margin:15px 0 28px;max-width:44ch}
+.contact-cta{display:flex;gap:13px;flex-wrap:wrap}
+.contact-card{background:rgba(255,255,255,.05);border:1px solid var(--card-line);border-radius:var(--r);padding:30px}
+.contact-card .row{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.contact-card .row:last-child{border-bottom:none}
+.contact-card .ic{flex:none;width:40px;height:40px;border-radius:11px;background:rgba(82,133,236,.18);display:flex;align-items:center;justify-content:center;color:var(--blue-lt)}
+.contact-card .row > span:last-child{display:flex;flex-direction:column;gap:3px}
+.contact-card .k{display:block;font-family:var(--mono);font-size:9.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--mist-dim)}
+.contact-card .v{display:block;font-family:var(--disp);font-weight:700;font-size:15px;color:#fff;word-break:break-word}
+/* footer */
+.foot{background:var(--navy-900);color:#fff;padding:46px 0 38px}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.foot .brand .t{font-size:17px}
+.foot .links{display:flex;gap:20px;flex-wrap:wrap}
+.foot .links a{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--mist)}
+.foot .links a:hover{color:#fff}
+.foot .legal{width:100%;border-top:1px solid rgba(255,255,255,.08);margin-top:26px;padding-top:22px;font-family:var(--mono);font-size:10.5px;letter-spacing:.5px;color:var(--mist-dim);line-height:1.7}
+@media(max-width:900px){
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}
+  .portrait{max-width:340px}
+  .steps,.svc-grid,.post-grid,.quote-grid{grid-template-columns:1fr}
+  .tool-grid{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .nav-links a:not(.btn){display:none}
+  .section{padding:56px 0}.hero{padding:56px 0 0}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+.nav-dd{position:relative;display:inline-flex;align-items:center}
+.nav-dd-btn{font-family:inherit;font-weight:600;font-size:13.5px;color:#aebbd2;background:none;border:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:0;line-height:inherit}
+.nav-dd-btn:hover,.nav-dd.open .nav-dd-btn{color:#fff}
+.nav-dd .dd-caret{font-size:10px;transition:transform .18s}
+.nav-dd.open .dd-caret{transform:rotate(180deg)}
+.nav-dd-menu{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%) translateY(-6px);min-width:212px;background:#0f1f3d;border:1px solid rgba(255,255,255,.13);border-radius:12px;padding:7px;box-shadow:0 18px 44px rgba(0,0,0,.42);opacity:0;visibility:hidden;transition:opacity .16s,transform .16s;z-index:400}
+.nav-dd.open .nav-dd-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.nav-dd-menu a{display:block!important;padding:9px 13px;border-radius:8px;color:#cdd8ee!important;font-size:13px;font-weight:500;white-space:nowrap;text-decoration:none}
+.nav-dd-menu a:hover{background:rgba(255,255,255,.09);color:#fff!important}
+.nav-dd-menu .dd-eyebrow{font-family:monospace;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:#7e8ba6;padding:6px 13px 4px}
+@media(max-width:760px){.nav-dd-menu{left:auto;right:0;transform:translateY(-6px)}.nav-dd.open .nav-dd-menu{transform:translateY(0)}}
+.cform{margin-top:22px;display:flex;flex-direction:column;gap:12px;max-width:470px}
+.cf-in{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:14.5px;background:var(--paper);color:var(--ink)}
+.cf-in::placeholder{color:var(--mist-dim)}
+.cf-in:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(59,130,246,.15)}
+textarea.cf-in{resize:vertical;min-height:120px;line-height:1.5}
+.cform .btn{align-self:flex-start;cursor:pointer;border:none;font-family:inherit}
+.cform .btn:disabled{opacity:.6;cursor:default}
+.cf-status{font-size:13px;min-height:1.2em;line-height:1.4}
+.cf-status.ok{color:var(--green);font-weight:600}
+.cf-status.err{color:var(--red);font-weight:600}
+.cform-alt{font-size:12.5px;color:var(--mist-dim);text-decoration:none;margin-top:2px}
+.cform-alt:hover{color:var(--blue)}
+
+/* ── Hero override — guaranteed visibility ── */
+header.hero, .hero {
+  position: relative;
+  background: linear-gradient(160deg, #1a3058 0%, #0B172E 70%) !important;
+  color: #ffffff !important;
+  padding: 80px 0 60px !important;
+  overflow: hidden;
+}
+.hero .topline { 
+  display: inline-block;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-bottom: 28px;
+}
+.hero .topline .eyebrow { 
+  color: #aebbd2 !important; 
+  font-size: 11px;
+  font-family: 'DM Mono', monospace;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.hero h1 { 
+  font-size: clamp(38px, 6vw, 68px) !important;
+  color: #ffffff !important;
+  letter-spacing: -1.5px;
+  max-width: 16ch;
+  line-height: 1.1;
+  font-weight: 800;
+}
+.hero h1 .b { color: #60a5fa !important; }
+.hero .lede { 
+  color: #aebbd2 !important;
+  font-size: clamp(15px, 1.8vw, 18px) !important;
+  max-width: 54ch;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+.hero-cta { 
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+.tile .num { color: #ffffff !important; }
+.tile .lbl { color: #aebbd2 !important; }
+
+
+.gal-grid{display:grid;grid-template-columns:1.45fr 1fr;gap:16px;margin-top:42px}
+.gal{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:var(--paper-2)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/3}
+.gal.tall img{aspect-ratio:3/4}
+.gal .cap{position:absolute;left:0;right:0;bottom:0;padding:14px 18px;background:linear-gradient(180deg,rgba(11,23,46,0) 0%,rgba(11,23,46,.82) 100%);color:#fff;font-size:13px;line-height:1.45}
+.gal .cap b{display:block;font-family:var(--disp);font-size:14px;margin-bottom:2px}
+.gal-facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.gal-facts span{font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--slate);border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:#fff}
+@media(max-width:760px){.gal-grid{grid-template-columns:1fr}.gal.tall img{aspect-ratio:4/3}}
+
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.snap{background:var(--card-fill);border:1px solid var(--card-line);border-radius:var(--r);overflow:hidden;backdrop-filter:blur(4px)}
+.snap img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.snap .body{padding:18px 20px 20px}
+.snap .kick{font-family:var(--mono);font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--blue-lt);margin-bottom:6px}
+.snap h3{font-family:var(--disp);font-size:16px;color:#fff;line-height:1.3;margin-bottom:12px}
+.snap .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.snap .stats div{background:rgba(255,255,255,.06);border:1px solid var(--card-line);border-radius:10px;padding:10px 8px;text-align:center}
+.snap .stats b{display:block;font-family:var(--disp);font-size:18px;color:#fff;line-height:1}
+.snap .stats span{font-family:var(--mono);font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--mist-dim);display:block;margin-top:5px}
+.snap q{display:block;font-size:13px;line-height:1.5;color:var(--mist);font-style:italic}
+.snap q::before,.snap q::after{content:"“";color:var(--blue-lt)} .snap q::after{content:"”"}
+.snap .src{font-family:var(--mono);font-size:10px;color:var(--mist-dim);margin-top:6px}
+.snap a{color:var(--blue-lt);font-size:12.5px;font-weight:600;display:inline-block;margin-top:10px}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px}}
+
+.mk-hero{background:linear-gradient(168deg,var(--navy-700),var(--navy-900) 86%);color:#fff;padding:64px 0 40px}
+.mk-hero h1{font-family:var(--disp);font-size:clamp(32px,5vw,54px);letter-spacing:-1px;color:#fff;max-width:18ch}
+.mk-hero p{color:var(--mist);max-width:60ch;margin-top:14px;font-size:16px;line-height:1.6}
+.picker{position:sticky;top:64px;z-index:20;background:#fff;border-bottom:1px solid var(--line);padding:10px 0}
+.picker .wrap{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.picker a{font-family:var(--disp);font-weight:600;font-size:13px;color:var(--slate);border:1px solid var(--line);border-radius:999px;padding:8px 14px;transition:.15s}
+.picker a:hover{color:var(--ink);border-color:var(--ink)}
+.picker .soon{font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mist-dim);margin-left:auto}
+.mk{padding:56px 0;border-bottom:1px solid var(--line)}
+.mk .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.mk h2{font-family:var(--disp);font-size:28px;letter-spacing:-.5px;color:var(--ink)}
+.mk .head .acts{display:flex;gap:10px;flex-wrap:wrap}
+.mk .head a,.mk .head button{font-family:var(--disp);font-weight:600;font-size:12.5px;border-radius:10px;padding:9px 14px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.mk .head button{background:var(--red);color:#fff;border-color:var(--red)}
+.mk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.mk-item{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.5;color:var(--ink-soft)}
+.mk-item .n{font-family:var(--mono);font-size:11px;color:var(--red);min-width:22px;padding-top:3px}
+.mk-item b{color:var(--ink);font-family:var(--disp);font-weight:700}
+.mk-foot{font-family:var(--mono);font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mist-dim);margin-top:18px}
+@media(max-width:760px){.mk-grid{grid-template-columns:1fr}.picker{top:56px}}
+@media print{.nav,.picker,.mk-hero,.mk .head .acts,.foot{display:none!important}.mk{page-break-after:always;padding:20px 0}.mk-grid{grid-template-columns:1fr 1fr}}
+</style>
+<style id="mnav">
+.nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:none;cursor:pointer;padding:9px;flex:none}
+.nav-burger span{display:block;height:2px;width:100%;background:#fff;border-radius:2px;transition:.22s}
+.nav.open .nav-burger span:nth-child(1),.site-nav.open .nav-burger span:nth-child(1),.xsite.open .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .nav-burger span:nth-child(2),.site-nav.open .nav-burger span:nth-child(2),.xsite.open .nav-burger span:nth-child(2){opacity:0}
+.nav.open .nav-burger span:nth-child(3),.site-nav.open .nav-burger span:nth-child(3),.xsite.open .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.xsite{position:relative}
+@media(max-width:760px){
+  .nav-burger{display:flex}
+  .nav-links,.snav-links,.xsite-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0b1a35;border-top:1px solid rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.12);padding:6px 0;display:none;box-shadow:0 22px 44px rgba(0,0,0,.45);max-height:calc(100vh - 60px);overflow:auto;z-index:500}
+  .nav.open .nav-links,.site-nav.open .snav-links,.xsite.open .xsite-links{display:flex}
+  .nav-links>a,.snav-links>a,.xsite-links>a{display:block!important;padding:13px 24px!important;font-size:15px;border-bottom:1px solid rgba(255,255,255,.05);color:#cdd8ee!important}
+  .nav-links>a:hover,.snav-links>a:hover,.xsite-links>a:hover{color:#fff!important}
+  .nav-links .btn,.snav-links .btn,.xsite-links .xsite-cta{margin:12px 24px!important;text-align:center;display:block!important;background:#3b82f6!important;color:#fff!important;border-radius:10px}
+  .nav-dd{display:block!important;width:100%}
+  .nav-dd-btn{width:100%;justify-content:space-between!important;padding:13px 24px!important;font-size:15px;color:#cdd8ee!important}
+  .nav-dd-menu{position:static!important;transform:none!important;opacity:1!important;visibility:visible!important;background:rgba(255,255,255,.03)!important;border:none!important;box-shadow:none!important;border-radius:0!important;min-width:0!important;padding:0!important;display:none!important}
+  .nav-dd.open .nav-dd-menu{display:block!important}
+  .nav-dd-menu a{padding:11px 24px 11px 42px!important;border-bottom:1px solid rgba(255,255,255,.04)}
+  .nav-dd-menu .dd-eyebrow{padding:9px 24px 4px!important}
+}
+</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBCZ6NQJ3T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-NBCZ6NQJ3T');
+</script>
+
+</head>
+<body>
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">
+    <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="8" stroke="#79a0f3" stroke-width="2.4"/><path d="M14 20h12M20 14v12" stroke="#79a0f3" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="t">PA <b>Clinical</b> Bootcamp</span>
+  </a>
+  <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false" onclick="navToggle(this)"><span></span><span></span><span></span></button>
+  <div class="nav-links">
+    <a href="index.html#bootcamp">The Bootcamp</a>
+    <a href="pance-must-knows.html" style="color:#fff">20 Must-Knows</a>
+    <a href="pa-board-questions.html">Test Your Skills</a>
+    <div class="nav-dd">
+      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-haspopup="true" onclick="ddToggle(this,event)">Curriculum <span class="dd-caret">▾</span></button>
+      <div class="nav-dd-menu" role="menu">
+        <div class="dd-eyebrow">Board syllabi</div>
+        <a href="cardiology_bootcamp_syllabus_v11.html">Cardiology</a>
+        <a href="pulm_bootcamp_syllabus_v5.html">Pulmonary</a>
+        <a href="gi_bootcamp_syllabus_v2.html">GI &amp; Hepatology</a>
+        <a href="id_bootcamp_syllabus_v8.html">Infectious Disease</a>
+        <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
+        <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
+        <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
+        <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
+        <a href="pa-neuro-bootcamp-syllabus.html">Neurology</a>
+        <a href="pance_strategy_syllabus.html">Board Strategy</a>
+        <a href="pance_strategy_syllabus.html">Board Strategy</a>
+      </div>
+    </div>
+    <a href="pa-bootcamp-ecg-v3-standalone.html">ECG</a>
+    <a class="btn blue js-contact" href="index.html#contact">Get in touch</a>
+  </div>
+</div></nav>
+<header class="mk-hero"><div class="wrap"><span class="eyebrow">The Night-Before Review</span><h1>The 20 must-knows, per system.</h1><p>Each organ system reduced to the twenty clinical rules the PANCE actually tests — one page each, written to be read the night before the exam. No login. Screenshot it, print it, or bookmark this page. All seven bootcamp systems are here.</p></div></header>
+<div class="picker"><div class="wrap"><a href="#cardiology">Cardiology</a><a href="#pulmonary">Pulmonary</a><a href="#gi">GI &amp; Hepatology</a><a href="#infectious-disease">Infectious Disease</a><a href="#nephrology">Nephrology</a><a href="#endocrinology">Endocrinology</a><a href="#neurology">Neurology</a><span class="soon">7 systems · 140 rules</span></div></div>
+<section class="mk" id="cardiology"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Cardiology</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="cardiology_bootcamp_syllabus_v11.html">Open the full Cardiology syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>ACS pathway.</b> STEMI = ST elevation in 2 contiguous leads → cath lab within 90 min (lytics within 30 if no PCI in 120). NSTEMI/UA = troponin ± ST depression → heparin, DAPT, early cath. Aspirin, nitrates, beta-blocker unless RV infarct/shock.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>MI by lead.</b> II, III, aVF = inferior (RCA; check right-sided V4R — no nitrates if RV). V1–V4 = anterior (LAD). I, aVL, V5–6 = lateral (circumflex). ST depression V1–V3 with tall R = posterior.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>Post-MI complications.</b> Days 1–3: arrhythmia, cardiogenic shock. Days 3–7: free-wall rupture (tamponade), papillary muscle rupture (new MR), VSD (new murmur + thrill). Weeks: Dressler, aneurysm.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>Heart failure.</b> HFrEF (EF ≤40%): ARNI/ACEi + beta-blocker + MRA + SGLT2i — all four, titrated. HFpEF: SGLT2i, diuretics, control BP/AF. Acute decompensation: IV loop diuretic, nitrates, BiPAP; no beta-blocker initiation while wet.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Atrial fibrillation.</b> Rate control (beta-blocker/diltiazem) for most; rhythm control if symptomatic or new. Anticoagulate by CHA₂DS₂-VASc ≥2 (men) / ≥3 (women): DOAC > warfarin (warfarin for mechanical valve, mitral stenosis). Cardiovert unstable now; stable = 3 weeks anticoagulated or TEE first.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Tachycardia rules.</b> Unstable = synchronized cardioversion. SVT: vagal → adenosine. WPW with AF: procainamide/ibutilide — never AV-nodal blockers. Monomorphic VT stable: amiodarone. Torsades: magnesium, stop QT drugs. VF/pulseless VT: defibrillate.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>Bradycardia & blocks.</b> Symptomatic: atropine → pacing → epi/dopamine. Mobitz I (Wenckebach) = observe. Mobitz II and 3rd-degree = pacemaker. Any new high-grade block after inferior MI: pace.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Murmurs — systolic.</b> Aortic stenosis: crescendo-decrescendo, radiates to carotids, ↓ with Valsalva; syncope/angina/HF = replace. HOCM: ↑ with Valsalva/standing, ↓ with squatting. MR: holosystolic at apex → axilla. VSD: holosystolic LLSB with thrill.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Murmurs — diastolic.</b> Aortic regurgitation: decrescendo at LSB, wide pulse pressure, water-hammer pulse. Mitral stenosis: opening snap + diastolic rumble at apex, AF, rheumatic history. Diastolic murmurs are always pathologic.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Endocarditis.</b> Fever + new murmur + risk (IVDU → tricuspid, S. aureus; prosthetic valve; dental → viridans). Three blood cultures before antibiotics, then echo (TEE if TTE negative). Prophylaxis only for prosthetic valve, prior endocarditis, cyanotic CHD, transplant valvulopathy — amoxicillin 2 g before dental work.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Pericardial disease.</b> Pericarditis: pleuritic pain better sitting forward, friction rub, diffuse ST elevation with PR depression → NSAID + colchicine. Tamponade: Beck triad, pulsus paradoxus >10, electrical alternans → pericardiocentesis. Constriction: Kussmaul sign, pericardial knock.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Cardiomyopathies.</b> Dilated: systolic failure (alcohol, viral, doxorubicin, peripartum). Hypertrophic: young athlete syncope/sudden death, family history — beta-blocker, avoid dehydration/nitrates, ICD if high risk. Restrictive: amyloid, sarcoid, hemochromatosis. Takotsubo: stress, apical ballooning, clean coronaries.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Hypertension numbers.</b> Normal <120/80; stage 1 130–139/80–89; stage 2 ≥140/90. Target <130/80 for nearly all. First-line: thiazide (chlorthalidone), ACEi/ARB, CCB. Two drugs at stage 2. Emergency = organ damage: MAP −20–25% in hour 1.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Aortic dissection.</b> Tearing chest/back pain, pulse or BP differential, widened mediastinum; CTA (TEE if unstable). Type A (ascending) = surgery. Type B = medical. First drug is esmolol/labetalol to HR <60 and SBP <120 — beta-blocker before any vasodilator.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Shock by numbers.</b> Hypovolemic: ↓CVP, ↓CO, ↑SVR — fluids/blood. Cardiogenic: ↑CVP, ↓CO, ↑SVR — inotropes, no fluids. Septic: ↓SVR, ↑CO early — 30 mL/kg crystalloid, norepinephrine. Obstructive: tamponade, tension pneumothorax, massive PE — relieve the obstruction.</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Syncope.</b> Cardiac syncope (exertional, no prodrome, structural disease, abnormal ECG) is admitted and worked up: echo, monitor. Vasovagal: prodrome, trigger, reassure. Orthostatic: drop ≥20/10 — volume, review meds. Every syncope gets an ECG.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Peripheral arterial disease.</b> Claudication, ABI ≤0.9 (>1.4 = calcified, use toe-brachial). Supervised exercise, statin, antiplatelet, cilostazol (not in HF); revascularize for limb threat/rest pain. Acute limb ischemia (6 Ps) = heparin and vascular surgery now.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>DVT / venous disease.</b> Wells → D-dimer (low risk) or duplex. Anticoagulate 3 months provoked, indefinite unprovoked/recurrent; DOAC first-line. Superficial thrombophlebitis near the saphenofemoral junction gets anticoagulated. Chronic venous insufficiency: compression, elevation, ulcer over the medial malleolus.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>Lipids.</b> High-intensity statin for ASCVD, LDL ≥190, diabetes 40–75 with risk, or 10-year risk ≥20%; moderate for 7.5–20%. Add ezetimibe then PCSK9 inhibitor if LDL stays ≥70 in very high risk. Myalgia: check CK, try a different statin or alternate-day dosing.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Cardiac arrest.</b> CPR 100–120/min, defibrillate shockable rhythms (epinephrine every 3–5 min, amiodarone after 3rd shock). PEA/asystole: epinephrine, find the Hs and Ts. Targeted temperature management for comatose survivors. Hypothermia: rewarm before calling it.</div></div>
+  </div>
+  <div class="mk-foot">Cardiology · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="pulmonary"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Pulmonary</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="pulm_bootcamp_syllabus_v5.html">Open the full Pulmonary syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>Asthma control.</b> Step therapy: ICS-formoterol as reliever and maintenance (GINA), or SABA + daily ICS. Add LABA before raising ICS dose. Never LABA alone. Spirometry: obstructive with ≥12% and 200 mL bronchodilator reversibility.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Asthma exacerbation.</b> Peak flow <50% or can't speak in sentences = severe. Nebulized albuterol + ipratropium, systemic steroids within the hour, magnesium if severe. Normal or rising PaCO₂ in a tiring asthmatic = impending failure — ICU, intubate.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>COPD.</b> FEV₁/FVC <0.70 post-bronchodilator. GOLD groups A/B/E: bronchodilator → LABA + LAMA → add ICS only with eosinophils ≥300 or frequent exacerbations. Only smoking cessation, oxygen (PaO₂ ≤55 or SpO₂ ≤88%), and lung reduction in selected patients change mortality.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>COPD exacerbation.</b> SABA/SAMA, prednisone 40 mg × 5 days, antibiotics if increased purulence or ventilated (azithromycin, doxycycline, amoxicillin-clavulanate). Target SpO₂ 88–92%. BiPAP for pH <7.35 with PaCO₂ >45 — it reduces intubation and mortality.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Pneumonia.</b> CURB-65 / PSI decide admission. Outpatient healthy: amoxicillin or doxycycline (macrolide if resistance <25%). Comorbid: amoxicillin-clavulanate + macrolide, or respiratory FQ. Inpatient: beta-lactam + macrolide or FQ. Cover MRSA/Pseudomonas only with prior isolation or recent IV antibiotics + hospitalization.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Pneumonia clues.</b> Atypical (Mycoplasma): young, dry cough, cold agglutinins. Legionella: hyponatremia, diarrhea, hot tubs — urine antigen, FQ/azithromycin. Aspiration: right lower lobe, alcohol/stroke. Klebsiella: currant-jelly sputum, alcoholic. PJP: HIV CD4 <200, ↑LDH, ground glass — TMP-SMX + steroids if PaO₂ <70.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>Tuberculosis.</b> Latent: IGRA/TST positive, normal CXR → rifampin 4 months or INH 9 months (INH + pyridoxine). Active: RIPE × 2 months then RI × 4; airborne isolation; sputum × 3. Rifampin turns fluids orange and induces CYP; ethambutol = optic neuritis; INH = hepatitis, neuropathy; PZA = hyperuricemia.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Pulmonary embolism.</b> Wells: low → PERC/D-dimer; high → CTA (V/Q if contrast contraindicated; pregnancy → duplex then V/Q). Anticoagulate before imaging if high suspicion. Massive (hypotension) = thrombolysis or embolectomy. Sub-massive with RV strain: anticoagulate, monitor. Three months provoked; indefinite unprovoked.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Pneumothorax.</b> Tension: hypotension, tracheal deviation, absent breath sounds → needle decompression then chest tube; never wait for X-ray. Primary spontaneous small (<2–3 cm, stable): oxygen and observe. Large or symptomatic: aspiration or chest tube. Recurrent: pleurodesis.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Pleural effusion.</b> Light criteria for exudate (any one): fluid/serum protein >0.5, LDH >0.6, LDH >2/3 upper normal. Transudate = HF, cirrhosis, nephrotic. Exudate = infection, malignancy, PE. Complicated parapneumonic (pH <7.2, glucose <60, positive culture) or empyema = chest tube.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Lung nodule & cancer.</b> Nodule >8 mm or growing = PET/biopsy; <6 mm in low risk = no follow-up. Screen annual low-dose CT: age 50–80, ≥20 pack-years, quit <15 years ago. Small cell: central, smoker, SIADH/Lambert-Eaton/Cushing — chemo, not surgery. Squamous: central, cavitary, PTHrP hypercalcemia. Adenocarcinoma: peripheral, non-smokers.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Lung cancer syndromes.</b> Pancoast: shoulder pain, Horner syndrome, brachial plexus. SVC syndrome: facial plethora, arm swelling, dilated neck veins — small cell or lymphoma. Hoarseness = recurrent laryngeal nerve.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Interstitial lung disease.</b> Progressive dyspnea, dry cough, bibasilar Velcro crackles, clubbing, restrictive PFTs with ↓DLCO. IPF: honeycombing, UIP pattern → nirtedanib/pirfenidone, transplant. Sarcoid: bilateral hilar adenopathy, non-caseating granulomas, ↑ACE, hypercalcemia, erythema nodosum — steroids if symptomatic. Hypersensitivity pneumonitis: remove the antigen.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Occupational lung.</b> Asbestos: pleural plaques, lower lobes, mesothelioma; lung cancer risk multiplied by smoking. Silica: upper lobes, eggshell hilar calcification, TB risk. Coal: upper lobes. Berylliosis: mimics sarcoid. Byssinosis: Monday chest tightness.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Obstructive sleep apnea.</b> Snoring, witnessed apneas, daytime sleepiness, BMI ↑, neck circumference. Polysomnography: AHI ≥5 with symptoms or ≥15. CPAP first-line; weight loss; treat because of hypertension, AF, and stroke risk. Obesity hypoventilation adds daytime PaCO₂ >45.</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>ARDS.</b> Acute bilateral infiltrates, PaO₂/FiO₂ ≤300, not cardiogenic (normal wedge). Lung-protective ventilation: 6 mL/kg ideal body weight, plateau <30, permissive hypercapnia, PEEP; prone for P/F <150. Treat the cause (sepsis, aspiration, pancreatitis, transfusion).</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Cystic fibrosis.</b> Recurrent sinopulmonary infection, pancreatic insufficiency, meconium ileus, infertility. Sweat chloride ≥60 → CFTR genetics. Pseudomonas and Burkholderia colonization. Airway clearance, dornase alfa, hypertonic saline, CFTR modulators (elexacaftor/tezacaftor/ivacaftor), pancreatic enzymes, fat-soluble vitamins.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>Hemoptysis.</b> Massive (>100–600 mL/24 h): airway first, bleeding side down, bronchoscopy/bronchial artery embolization. Common causes: bronchitis, bronchiectasis, TB, cancer, PE. Everyone gets a CXR; CT if smoker >40 or persistent.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>Oxygen & ventilation.</b> Hypoxemia with normal A-a gradient = hypoventilation or high altitude. Widened gradient: V/Q mismatch (corrects with O₂) vs shunt (does not). Long-term O₂ criteria: PaO₂ ≤55 or SpO₂ ≤88%, or ≤59/89 with cor pulmonale/polycythemia. BiPAP for hypercapnic failure; CPAP for cardiogenic edema/OSA.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Pulmonary hypertension.</b> Mean PA pressure >20 mmHg on right heart catheterization; echo screens. Group 1 (PAH): idiopathic, scleroderma, drugs → PDE5i, endothelin antagonists, prostacyclins. Group 2 (left heart) and 3 (lung disease/hypoxia) = treat the cause; group 4 (CTEPH) = anticoagulate, thromboendarterectomy. Loud P2, RV heave, right heart failure.</div></div>
+  </div>
+  <div class="mk-foot">Pulmonary · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="gi"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">GI &amp; Hepatology</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="gi_bootcamp_syllabus_v2.html">Open the full GI &amp; Hepatology syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>GERD & Barrett.</b> Typical GERD: 8-week PPI trial; EGD for alarm features (dysphagia, weight loss, bleeding, age >60 new onset) or refractory symptoms. Barrett = intestinal metaplasia → surveillance EGD; dysplasia → ablation. PPI long-term: fracture, C. diff, B12, magnesium.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Peptic ulcer & H. pylori.</b> Duodenal ulcer pain improves with food; gastric worsens. Test: stool antigen or urea breath test off PPI × 2 weeks; biopsy on EGD. Treat: bismuth quadruple (PPI + bismuth + tetracycline + metronidazole) 14 days; confirm eradication ≥4 weeks after. Gastric ulcers get repeat EGD to exclude cancer.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>Upper GI bleed.</b> Two large IVs, fluids, type and cross, PPI drip, EGD within 24 h (12 h if variceal). Variceal: octreotide, ceftriaxone, band ligation, TIPS if refractory; beta-blocker for secondary prevention. Transfuse at Hb <7 (8 with CAD). Glasgow-Blatchford 0–1 = outpatient.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>Lower GI bleed.</b> Diverticulosis = painless bright red bleeding, most common. Angiodysplasia = elderly, aortic stenosis. Ischemic colitis = elderly, pain then bloody diarrhea, watershed areas. Exclude an upper source (NG lavage/EGD) if hemodynamically significant; colonoscopy after prep; CTA if brisk.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Dysphagia.</b> Solids only, progressive = mechanical (cancer, stricture, Schatzki ring) → EGD. Solids and liquids from the start = motility (achalasia: bird-beak esophagram, manometry; scleroderma). Oropharyngeal (coughing, nasal regurgitation) = neurologic → modified barium swallow.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Acute pancreatitis.</b> Two of three: epigastric pain to the back, lipase >3× normal, imaging. Gallstones and alcohol lead. Aggressive lactated Ringer's, analgesia, early oral feeding; no routine antibiotics; ERCP only for cholangitis or persistent obstruction; cholecystectomy same admission for gallstone pancreatitis. Necrosis/organ failure = severe.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>Gallbladder.</b> Biliary colic: RUQ ultrasound, elective cholecystectomy. Cholecystitis: Murphy sign, wall thickening/pericholecystic fluid, HIDA if unclear → antibiotics + cholecystectomy within 72 h. Choledocholithiasis: dilated duct, ↑ALP/bilirubin → ERCP. Cholangitis (Charcot triad ± Reynolds pentad) = antibiotics + urgent ERCP.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Hepatitis serology.</b> HBsAg+ = infected; anti-HBs alone = vaccinated; anti-HBs + anti-HBc IgG = recovered; IgM anti-HBc = acute (window period). HBeAg = high replication. Hepatitis C: antibody then RNA; treat everyone with DAAs 8–12 weeks. Hepatitis A/E: fecal-oral, self-limited (E is dangerous in pregnancy).</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Cirrhosis complications.</b> Ascites: diuretics (spironolactone:furosemide 100:40), salt restriction; SBP = PMN ≥250 → ceftriaxone + albumin, then prophylaxis. Varices: screen EGD, non-selective beta-blocker. Hepatic encephalopathy: lactulose ± rifaximin, find the trigger. HCC: ultrasound + AFP every 6 months.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Liver labs pattern.</b> AST:ALT >2 = alcohol. ALT >>1,000 = viral, ischemic, acetaminophen. ↑ALP with ↑GGT = cholestatic → ultrasound; PBC (AMA, middle-aged woman, ursodiol), PSC (IBD, beading on MRCP). Hemochromatosis: ferritin/TSAT ↑, phlebotomy. Wilson: young, Kayser-Fleischer rings, low ceruloplasmin. Autoimmune: ANA/ASMA, steroids.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Acetaminophen.</b> Rumack-Matthew nomogram from 4 h post-ingestion; N-acetylcysteine if above the line, unknown timing, or any hepatotoxicity — it works best within 8 hours. King's College criteria for transplant referral.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Inflammatory bowel disease.</b> Crohn: skip lesions, transmural, mouth-to-anus, fistulas, cobblestoning, non-caseating granulomas, B12/bile-acid malabsorption. UC: continuous from rectum, mucosal, bloody diarrhea, toxic megacolon, colon cancer surveillance at 8 years, PSC. Induction: 5-ASA (UC), steroids; maintenance: thiopurines, anti-TNF. Colectomy cures UC.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Diarrhea by clue.</b> Bloody + fever = invasive (Shigella, Campylobacter, EHEC — no antibiotics for O157:H7/HUS risk). Recent antibiotics = C. difficile → oral vancomycin or fidaxomicin; fulminant = vancomycin + IV metronidazole. Hikers/travelers = Giardia (metronidazole). Chronic + weight loss = celiac, IBD, malabsorption.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Celiac disease.</b> Diarrhea, bloating, iron-deficiency anemia, dermatitis herpetiformis, osteoporosis. Tissue transglutaminase IgA (with total IgA) while eating gluten; duodenal biopsy villous atrophy confirms. Gluten-free diet; screen for deficiencies; lymphoma risk if untreated.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Colorectal screening.</b> Average risk: start at 45 — colonoscopy every 10 years, FIT yearly, or stool DNA every 3 years. First-degree relative with CRC: colonoscopy at 40 or 10 years before their diagnosis, every 5 years. Adenoma follow-up: 1–2 small = 7–10 years; advanced or ≥3 = 3 years. FAP: colectomy; Lynch: colonoscopy every 1–2 years from 20–25.</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Appendicitis & diverticulitis.</b> Appendicitis: periumbilical pain migrating to RLQ, anorexia, McBurney, Rovsing; CT (ultrasound in children/pregnancy); appendectomy. Diverticulitis: LLQ pain, fever, CT; uncomplicated = outpatient, antibiotics optional in healthy patients; complicated (abscess, perforation) = admit, drain/surgery; colonoscopy 6–8 weeks after to exclude cancer.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Bowel obstruction.</b> SBO: adhesions > hernia; colicky pain, vomiting, distension, air-fluid levels; NG decompression, fluids, surgery for strangulation (fever, peritonitis, lactate). LBO: cancer, volvulus (sigmoid: coffee bean, decompress with sigmoidoscopy). Ogilvie: pseudo-obstruction, neostigmine.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>Mesenteric ischemia.</b> Acute: pain out of proportion to exam, AF or atherosclerosis, lactate ↑ → CTA, heparin, embolectomy/resection. Chronic: postprandial pain, weight loss, food fear — revascularize. Ischemic colitis: elderly after hypotension, bloody diarrhea, watershed; supportive.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>Anorectal.</b> Hemorrhoids: fiber, sitz baths; banding for internal grade 1–3; thrombosed external = excision within 72 h. Anal fissure: painful bleeding with defecation, posterior midline → topical nitroglycerin/diltiazem; lateral fissures suggest Crohn/HIV. Perianal abscess: I&D; fistula: seton/fistulotomy. Anal cancer: HPV, MSM/HIV.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>GI cancers.</b> Esophageal: adenocarcinoma (GERD/Barrett, distal) vs squamous (alcohol/tobacco, proximal). Gastric: H. pylori, Virchow node, Sister Mary Joseph nodule. Pancreatic: painless jaundice, Courvoisier gallbladder, CA 19-9, Trousseau syndrome, new diabetes >50. HCC: cirrhosis + AFP + arterial enhancement. Carcinoid: flushing, diarrhea, 5-HIAA.</div></div>
+  </div>
+  <div class="mk-foot">GI &amp; Hepatology · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="infectious-disease"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Infectious Disease</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="id_bootcamp_syllabus_v8.html">Open the full Infectious Disease syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>Sepsis.</b> qSOFA/SIRS to screen, lactate >2 and hypotension define septic shock. Blood cultures before antibiotics, antibiotics within 1 hour, 30 mL/kg crystalloid, norepinephrine for MAP <65, source control. De-escalate at 48–72 h on cultures.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Empiric antibiotic map.</b> MRSA: vancomycin, linezolid, daptomycin (not for pneumonia), TMP-SMX/doxycycline outpatient. Pseudomonas: pip-tazo, cefepime, meropenem, ciprofloxacin. Anaerobes: metronidazole, pip-tazo, clindamycin. Atypicals: macrolide, doxycycline, FQ. ESBL: carbapenem.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>Meningitis.</b> LP before antibiotics unless focal deficit, papilledema, immunocompromise, seizure, altered mental status — then CT first but antibiotics first of all. Bacterial CSF: neutrophils, glucose <40, protein >200. Empiric: ceftriaxone + vancomycin (+ ampicillin if <1 month or >50 for Listeria) + dexamethasone before/with the first dose. Rifampin for contacts of meningococcus.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>HIV essentials.</b> Screen everyone 15–65 once; 4th-generation Ag/Ab then HIV RNA. Start ART at diagnosis regardless of CD4. Prophylaxis: CD4 <200 TMP-SMX (PJP), <100 add toxoplasma coverage, <50 MAC no longer routine if on ART. PrEP: tenofovir-emtricitabine daily or cabotegravir injection. PEP within 72 h × 28 days.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Opportunistic infections.</b> PJP: CD4 <200, ↑LDH, ground glass → TMP-SMX + steroids if PaO₂ <70. Toxoplasma: ring-enhancing lesions → pyrimethamine-sulfadiazine. Cryptococcus: CD4 <100, headache, high opening pressure → amphotericin + flucytosine. CMV retinitis: CD4 <50 → ganciclovir. Esophageal candidiasis → fluconazole. Kaposi = HHV-8.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Tuberculosis.</b> IGRA preferred (BCG-vaccinated); TST ≥5 mm HIV/contacts/immunosuppressed, ≥10 mm high-risk, ≥15 mm everyone. Latent: rifampin 4 months. Active: RIPE 2 + RI 4, airborne isolation, DOT. Drug toxicities: INH hepatitis/neuropathy (B6), rifampin orange fluids/CYP induction, ethambutol vision, PZA gout/liver.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>Sexually transmitted infections.</b> Gonorrhea: ceftriaxone 500 mg IM (1 g if ≥150 kg); chlamydia: doxycycline 100 mg BID × 7 days (azithromycin 1 g in pregnancy). Test of cure in pregnancy; retest at 3 months; treat partners (EPT). PID: ceftriaxone + doxycycline + metronidazole. Syphilis: benzathine penicillin — 1 dose early, 3 weekly doses late latent; neurosyphilis IV penicillin; desensitize penicillin-allergic pregnant patients.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Genital ulcers & discharge.</b> Painless ulcer = syphilis (chancre) or LGV; painful = HSV (vesicles) or chancroid (ragged, painful nodes). Trichomonas: strawberry cervix, motile trichomonads → metronidazole, treat partner. BV: clue cells, fishy whiff, pH >4.5 → metronidazole. Candida: pseudohyphae → fluconazole.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Urinary tract infection.</b> Uncomplicated cystitis: nitrofurantoin 5 days, TMP-SMX 3 days, fosfomycin single dose. Pyelonephritis: ceftriaxone or FQ (if resistance <10%); admit if unable to take PO, pregnant, obstructed. Asymptomatic bacteriuria treated only in pregnancy and before urologic procedures. Men: 7-day course, evaluate prostate.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Skin & soft tissue.</b> Non-purulent cellulitis (strep): cephalexin. Purulent/abscess (MRSA): I&D ± TMP-SMX or doxycycline. Necrotizing fasciitis: pain out of proportion, crepitus, rapid spread → surgical debridement + broad antibiotics + clindamycin. Animal bite: amoxicillin-clavulanate (Pasteurella); cat scratch: azithromycin. Diabetic foot: probe-to-bone, MRI for osteomyelitis.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Endocarditis.</b> Modified Duke criteria; 3 blood culture sets before antibiotics, TTE then TEE. Native valve/IVDU: vancomycin ± cefepime/gentamicin; prosthetic: add rifampin. Surgery for HF, abscess, persistent bacteremia, large mobile vegetation with emboli. S. bovis = colonoscopy. Prophylaxis: amoxicillin 2 g for high-risk cardiac lesions only.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Tick-borne.</b> Lyme: erythema migrans = treat without testing (doxycycline 10–14 days; amoxicillin in pregnancy/young children); facial palsy, AV block, arthritis later; IV ceftriaxone for carditis with high-grade block or meningitis. RMSF: fever, headache, rash wrists/ankles → palms/soles, thrombocytopenia, hyponatremia — doxycycline immediately, all ages. Anaplasma/Ehrlichia: leukopenia, ↑LFTs — doxycycline. Babesia: hemolysis, Maltese cross — atovaquone + azithromycin.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Influenza & COVID.</b> Influenza: oseltamivir within 48 h (any time if hospitalized/high-risk); vaccinate everyone ≥6 months yearly. COVID-19: nirmatrelvir-ritonavir within 5 days for high-risk outpatients (check interactions); hospitalized hypoxic = dexamethasone ± remdesivir; anticoagulation prophylaxis.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Vaccines — adults.</b> Tdap once then Td/Tdap every 10 years (Tdap each pregnancy 27–36 weeks). Pneumococcal: PCV20 (or PCV21) once at ≥50 or with risk conditions. Zoster: recombinant 2 doses at ≥50. HPV through 26 (shared decision to 45). MMR/varicella/live vaccines never in pregnancy or severe immunosuppression. RSV ≥75 (60–74 with risk), and in pregnancy 32–36 weeks.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Fever in the returned traveler.</b> Malaria until proven otherwise: thick and thin smears × 3, rapid antigen. P. falciparum severe → IV artesunate; uncomplicated → artemether-lumefantrine; P. vivax/ovale add primaquine (check G6PD). Typhoid: fever, relative bradycardia, rose spots → ceftriaxone/azithromycin. Dengue: fever, retro-orbital pain, thrombocytopenia — no NSAIDs, no aspirin.</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Hepatitis & bloodborne exposure.</b> Needlestick: wash, baseline HIV/HBV/HCV, HIV PEP within 72 h, HBIG + vaccine if non-immune to hepatitis B; no PEP exists for hepatitis C — test RNA at 4–6 weeks. Anti-HBs ≥10 = immune.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Osteomyelitis & septic joint.</b> Septic arthritis: hot swollen joint → arthrocentesis before antibiotics (WBC >50,000, positive Gram stain); S. aureus most common, gonococcal in sexually active young adults (migratory, tenosynovitis, pustules) — ceftriaxone. Osteomyelitis: MRI, bone biopsy for the organism, 4–6 weeks IV; salmonella in sickle cell, Pseudomonas in puncture wounds through sneakers.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>Fungal infections.</b> Histoplasma: Ohio/Mississippi valleys, caves/bird droppings, mediastinal nodes, pancytopenia. Coccidioides: Southwest, erythema nodosum, eosinophilia. Blastomyces: Great Lakes, skin/bone, broad-based budding. Mild-moderate → itraconazole/fluconazole; severe → amphotericin B. Aspergillus: neutropenia, halo sign → voriconazole. Mucor: DKA, black eschar → surgery + amphotericin.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>C. difficile.</b> Diarrhea after antibiotics (clindamycin, FQ, cephalosporins) or PPI; test only unformed stool (toxin/PCR). Non-severe and severe: oral vancomycin or fidaxomicin 10 days; fulminant (hypotension, ileus, megacolon): vancomycin PO/PR + IV metronidazole, surgery. Recurrence: fidaxomicin, bezlotoxumab, fecal transplant. Contact precautions, soap and water (alcohol gel fails).</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Immunocompromised fever.</b> Febrile neutropenia (ANC <500, T ≥38.3): cultures, then cefepime/pip-tazo/meropenem within an hour; add vancomycin for line infection, MRSA, hypotension, mucositis; antifungal if fever persists 4–7 days. Transplant recipients: CMV at months 1–6, PJP prophylaxis, no live vaccines. Asplenia: encapsulated organisms — vaccinate, treat fever as an emergency.</div></div>
+  </div>
+  <div class="mk-foot">Infectious Disease · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="nephrology"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Nephrology</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="nephro_bootcamp_syllabus_v1.html">Open the full Nephrology syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>KDIGO AKI.</b> Cr &uarr;&ge;0.3 in 48 h, or &ge;1.5&times; in 7 d, or UO &lt;0.5 mL/kg/h &times; 6 h. Stage 3 = 3&times;, Cr &ge;4, KRT, anuria 12 h.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Prerenal vs ATN.</b> BUN:Cr &gt;20, FENa &lt;1%, bland urine, improves with volume = prerenal. FENa &gt;2%, muddy casts, no response = ATN.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>FENa limits.</b> Invalid on diuretics (use FEUrea &lt;35%). Low-FENa impostors: contrast, rhabdo, hemolysis, hepatorenal, sepsis, early GN.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>Sediment.</b> Muddy = ATN. RBC casts = GN. WBC casts = AIN/pyelo. Fatty/Maltese = nephrotic. Envelope oxalate, rhomboid urate, coffin-lid struvite, hexagon cystine.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Dipstick traps.</b> Heme + / RBC &minus; = myoglobin. Protein &minus; / UPCR + / low anion gap = myeloma light chains.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Nephrotic range.</b> &gt;3.5 g/day, albumin &lt;3.5, edema, lipids. Child = steroids (MCD). Adult = biopsy. Membranous = renal vein thrombosis.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>RBC casts.</b> Glomerular bleeding = glomerulonephritis. Never benign. Serologies and nephrology the same week.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Complement shortcut.</b> Low C3: PSGN (weeks), lupus (+C4), MPGN/HCV, endocarditis. Normal C3: IgA (days), ANCA, anti-GBM.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Pulmonary-renal.</b> Hemoptysis + RBC casts: send ANCA + anti-GBM, pulse steroids now, plasmapheresis for anti-GBM/hemorrhage.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Hyperkalemia.</b> STABILIZE (calcium; any ECG change or K &ge;6.5) &rarr; SHIFT (insulin/dextrose, albuterol) &rarr; REMOVE (loop, SZC/patiromer, dialysis). Kayexalate is out.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Hyponatremia.</b> Serum osm &rarr; urine osm (&lt;100 = intake) &rarr; volume + urine Na. SIADH needs normal TSH/cortisol. Saline for hypovolemia; restriction for SIADH.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Sodium speed limit.</b> Severe symptoms: 3% saline 100&ndash;150 mL &times;3 (+4&ndash;6). Chronic: &le;8 mEq/L per 24 h. Overshoot: D5W + desmopressin. Hypernatremia &le;10&ndash;12/day.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Anion gap approach.</b> AG = Na &minus; Cl &minus; HCO<sub>3</sub> (+2.5 per g/dL albumin &lt;4). Gap: MUDPILES &rarr; osmolar gap. Non-gap: HARDASS &rarr; urine anion gap (neg = diarrhea, pos = RTA).</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Winter&rsquo;s formula.</b> Expected PaCO<sub>2</sub> = 1.5 &times; HCO<sub>3</sub> + 8 &plusmn; 2. Outside the range = second disorder.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>RTA 1 / 2 / 4.</b> Type 1: urine pH &gt;5.5, low K, stones (Sj&ouml;gren, amphotericin). Type 2: Fanconi (myeloma, tenofovir). Type 4: high K (diabetes, NSAIDs, ACEi).</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Stones.</b> Non-contrast CT; ultrasound in pregnancy (no CT first, no ESWL). &le;10 mm: NSAID + tamsulosin + 14-day reimage. Never restrict calcium.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Infected obstruction.</b> Fever + obstructing stone = IV antibiotics + stent or nephrostomy TODAY. Antibiotics alone fail.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>CKD principle.</b> &ge;3 months. G 90/60/45/30/15; A 30/300. Four pillars: max ACEi/ARB (Cr &le;30% OK, never two), SGLT2i &ge;20, finerenone, GLP-1 RA. Iron before ESA.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>AEIOU.</b> Refractory Acidosis, Electrolytes (K), Ingestions (SLIME), Overload, Uremia (pericarditis, encephalopathy). Refractory is the word.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Dialysis &amp; transplant.</b> Fistula first, subclavian never. Catheter fever = cultures, vancomycin, pull the line. No thrill = same-day thrombectomy. BK = reduce; rejection = increase. Azole + tacrolimus = toxicity.</div></div>
+  </div>
+  <div class="mk-foot">Nephrology · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="endocrinology"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Endocrinology</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="endocrinology_bootcamp_syllabus_v1.html">Open the full Endocrinology syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>Diabetes numbers.</b> A1c &ge;6.5 &middot; FPG &ge;126 &middot; OGTT &ge;200 &middot; random &ge;200 + symptoms. Prediabetes 5.7 / 100 / 140. Screen at 35.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Drug by comorbidity.</b> HF or CKD &rarr; SGLT2i. ASCVD or obesity &rarr; GLP-1 RA / tirzepatide. A1c &gt;10 or catabolic &rarr; insulin. Pioglitazone never in HF.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>DKA order.</b> Fluids &rarr; K (hold insulin if &lt;3.3) &rarr; insulin &rarr; dextrose at ~200&ndash;250 &rarr; stop the drip only after the gap closes with basal overlap.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>HHS.</b> Glucose &gt;600, osm &gt;320, pH &gt;7.3, obtunded. Fluids are the treatment.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Morning hyperglycemia.</b> 3 AM low = Somogyi &rarr; less insulin. 3 AM normal/high = dawn &rarr; more or later basal.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Hypoglycemia.</b> Rule of 15; glucagon if not swallowing; sulfonylurea &rarr; admit + octreotide. High insulin + low C-peptide = injected insulin.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>TSH first.</b> TSH&uarr; FT4&darr; = Hashimoto. TSH&darr; FT4&uarr; = thyrotoxicosis &rarr; RAIU/TRAb. Low/normal TSH + low FT4 = central &rarr; cortisol before levothyroxine.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Uptake decides.</b> High uptake = Graves/toxic nodule &rarr; thionamide, RAI, surgery. Low uptake = thyroiditis/factitious &rarr; NSAID + beta-blocker, no thionamide.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Thyroid emergencies.</b> Storm: thionamide &rarr; iodine 1 h later &rarr; propranolol &rarr; steroids. Myxedema coma: IV T4 + hydrocortisone + passive warming.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Thyroid nodule.</b> TSH low &rarr; scan (hot = benign). Normal TSH &rarr; ultrasound &rarr; FNA &ge;1 cm if suspicious. MTC = calcitonin, RET, MEN 2.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Thionamide rules.</b> Methimazole first-line; PTU in the first trimester and storm. Fever + sore throat = stop and CBC. Never RAI in pregnancy.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Adrenal insufficiency.</b> Unstable: draw cortisol/ACTH, give hydrocortisone and saline NOW. Stable: AM cortisol &rarr; cosyntropin. ACTH&uarr; + K&uarr; + pigment = primary; steroid withdrawal = most common secondary.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Cushing algorithm.</b> Exclude exogenous &rarr; screen &times;2 (1-mg DST, salivary, urine) &rarr; ACTH (low = adrenal; high = pituitary/ectopic &rarr; high-dose DST/IPSS) &rarr; image last.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Adrenal hypertension.</b> Low K + resistant HTN &rarr; aldosterone/renin ratio; AVS before surgery. Paroxysms &rarr; metanephrines; alpha before beta before surgery.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Incidentaloma.</b> Two questions: functioning (DST, metanephrines, ARR) and malignant (&gt;4 cm, &gt;10 HU, slow washout).</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Calcium / PTH.</b> Ca&uarr; PTH&uarr; = primary hyperpara (surgery: symptoms, Ca &gt;1 above normal, &lt;50, eGFR &lt;60, T &le;&minus;2.5, stones; low urine Ca = FHH). Ca&uarr; PTH&darr; = cancer/granuloma/vitamin D.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Severe hypercalcemia.</b> Saline &rarr; calcitonin &rarr; zoledronate (denosumab if CKD); steroids for lymphoma/granuloma; no thiazides.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>Hypocalcemia &amp; bone.</b> Tetany/QT = IV calcium; hypoparathyroidism needs calcitriol. Osteoporosis: T &le;&minus;2.5 or fragility fracture = bisphosphonate (eGFR &ge;35), denosumab if not.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>Pituitary rule.</b> Prolactinoma = cabergoline (even macro). Everything else = transsphenoidal surgery. Acromegaly: IGF-1 &rarr; OGTT &rarr; MRI. Apoplexy: steroids first.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Water.</b> DI: dilute urine + high Na; DDAVP response = central. SIADH: urine osm &gt;100, urine Na &gt;30, euvolemic, normal TSH/cortisol; restrict; 3% for seizures; &le;8 in 24 h.</div></div>
+  </div>
+  <div class="mk-foot">Endocrinology · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+<section class="mk" id="neurology"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Neurology</span><h2>The 20 things to know before your PANCE</h2></div><div class="acts"><a href="pa-neuro-bootcamp-syllabus.html">Open the full Neurology syllabus →</a><button type="button" onclick="window.print()">Print / save PDF</button></div></div>
+  <div class="mk-grid">
+      <div class="mk-item"><span class="n">01</span><div><b>Stroke — first minutes.</b> Last known well, glucose, non-contrast CT to exclude hemorrhage. Alteplase/tenecteplase within 4.5 h if no contraindications (BP <185/110 before lysis); thrombectomy for large-vessel occlusion up to 24 h with perfusion imaging. Permissive hypertension to 220/120 if no lysis. Aspirin after 24 h; DAPT 21 days for minor stroke/TIA.</div></div>
+      <div class="mk-item"><span class="n">02</span><div><b>Stroke by artery.</b> MCA: contralateral face/arm weakness, aphasia (left), neglect (right). ACA: leg weakness, abulia, incontinence. PCA: contralateral homonymous hemianopia with macular sparing. Vertebrobasilar: crossed findings, vertigo, diplopia, dysarthria; locked-in. Lacunar: pure motor or sensory, clumsy hand.</div></div>
+      <div class="mk-item"><span class="n">03</span><div><b>Hemorrhagic stroke.</b> Intracerebral: hypertension, reverse anticoagulation (PCC + vitamin K; idarucizumab; andexanet), SBP 140–160, neurosurgery for cerebellar >3 cm. Subarachnoid: thunderclap headache → CT (LP for xanthochromia if CT negative after 6 h) → CTA; nimodipine, secure the aneurysm, watch for vasospasm days 3–14.</div></div>
+      <div class="mk-item"><span class="n">04</span><div><b>TIA & secondary prevention.</b> ABCD² for risk; MRI, carotid imaging, ECG/monitor for AF, echo. Carotid endarterectomy for symptomatic 70–99% stenosis within 2 weeks. Statin high-intensity, antiplatelet (anticoagulate for AF), BP <130/80, diabetes control, stop smoking.</div></div>
+      <div class="mk-item"><span class="n">05</span><div><b>Seizure workup.</b> First unprovoked seizure: glucose, electrolytes, tox screen, MRI, EEG; treat if abnormal EEG/MRI, nocturnal, or second seizure. Provoked (alcohol withdrawal, hypoglycemia, hyponatremia, drugs) = fix the cause, no long-term AED. Driving restrictions per state. Todd paralysis is transient post-ictal weakness.</div></div>
+      <div class="mk-item"><span class="n">06</span><div><b>Status epilepticus.</b> Seizure >5 min or recurrent without recovery. ABCs, glucose/thiamine, lorazepam IV (midazolam IM if no access) → levetiracetam, fosphenytoin, or valproate → intubate and propofol/midazolam infusion. Eclampsia = magnesium. Isoniazid overdose = pyridoxine.</div></div>
+      <div class="mk-item"><span class="n">07</span><div><b>Antiepileptic pearls.</b> Focal: levetiracetam, lamotrigine, carbamazepine (SJS in HLA-B*1502, hyponatremia). Generalized: valproate (teratogenic, hepatotoxic, pancreatitis, weight), lamotrigine (rash — titrate slowly), levetiracetam (mood). Absence: ethosuximide. Pregnancy: lamotrigine/levetiracetam + folate 4 mg; never valproate.</div></div>
+      <div class="mk-item"><span class="n">08</span><div><b>Headache red flags.</b> SNOOP: systemic symptoms, neurologic deficit, onset sudden, older >50, pattern change. Thunderclap = SAH. New headache >50 with jaw claudication/vision = giant cell arteritis: ESR/CRP, start prednisone before biopsy. Papilledema + obese young woman = idiopathic intracranial hypertension: LP (high opening pressure), acetazolamide, weight loss.</div></div>
+      <div class="mk-item"><span class="n">09</span><div><b>Migraine, tension, cluster.</b> Migraine: unilateral pulsatile, nausea, photophobia, aura; abort with NSAID/triptan (no triptans with CAD/hemiplegic migraine); prevent with propranolol, topiramate, amitriptyline, CGRP antagonists (≥4/month). Tension: bilateral band, NSAIDs. Cluster: unilateral orbital, tearing, rhinorrhea, restless; abort with 100% oxygen/sumatriptan SC, prevent with verapamil.</div></div>
+      <div class="mk-item"><span class="n">10</span><div><b>Multiple sclerosis.</b> Woman 20–40; optic neuritis, INO, Lhermitte, Uhthoff, bladder symptoms. MRI: periventricular ovoid lesions separated in space and time; CSF oligoclonal bands. Acute relapse: high-dose IV methylprednisolone (plasma exchange if refractory). Disease-modifying: interferon, glatiramer, natalizumab (PML/JC virus), ocrelizumab. Spasticity: baclofen.</div></div>
+      <div class="mk-item"><span class="n">11</span><div><b>Parkinson vs mimics.</b> Parkinson: resting tremor, bradykinesia, cogwheel rigidity, asymmetric onset — levodopa/carbidopa (dyskinesias), dopamine agonists (impulse control), MAO-B inhibitors. Drug-induced: symmetric, antipsychotics/metoclopramide. Lewy body: dementia + visual hallucinations + parkinsonism; avoid antipsychotics. Essential tremor: action tremor, better with alcohol — propranolol/primidone. Normal pressure hydrocephalus: wet, wobbly, wacky — LP improves, shunt.</div></div>
+      <div class="mk-item"><span class="n">12</span><div><b>Dementia types.</b> Alzheimer: gradual memory-first, temporoparietal atrophy — cholinesterase inhibitor, memantine. Vascular: stepwise, vascular risk. Frontotemporal: personality/language first, younger. Lewy body: fluctuations, hallucinations, REM sleep disorder. Reversible: B12, TSH, depression, NPH, medications. Delirium is acute and fluctuating with inattention.</div></div>
+      <div class="mk-item"><span class="n">13</span><div><b>Guillain-Barré & myasthenia.</b> GBS: ascending symmetric weakness, areflexia, after Campylobacter/viral illness; CSF albuminocytologic dissociation; monitor FVC/NIF, intubate if FVC <20 mL/kg; IVIG or plasmapheresis, no steroids. Myasthenia: fatigable ptosis/diplopia/bulbar weakness, AChR antibodies, ice-pack test, CT chest for thymoma — pyridostigmine, steroids; crisis = intubate, IVIG/plasmapheresis. Lambert-Eaton: proximal weakness improves with use, small cell lung cancer.</div></div>
+      <div class="mk-item"><span class="n">14</span><div><b>Spinal cord emergencies.</b> Cauda equina: saddle anesthesia, urinary retention with overflow, bilateral leg weakness — emergent MRI and decompression. Cord compression (metastasis, abscess): back pain + weakness + sensory level → dexamethasone, MRI, neurosurgery/radiation. Epidural abscess: fever, back pain, IVDU — MRI, antibiotics, drainage.</div></div>
+      <div class="mk-item"><span class="n">15</span><div><b>Neuropathy patterns.</b> Distal symmetric stocking-glove = diabetes, alcohol, B12 (with dorsal column signs), chemotherapy — gabapentin, duloxetine, foot care. Mononeuropathy: carpal tunnel (median; splint, steroid injection, release), foot drop (peroneal), Bell palsy (whole face including forehead → prednisone within 72 h ± valacyclovir, eye protection). Central facial weakness spares the forehead.</div></div>
+      <div class="mk-item"><span class="n">16</span><div><b>Vertigo.</b> Peripheral: BPPV (seconds, positional, Dix-Hallpike → Epley), vestibular neuritis (days, after URI, unidirectional nystagmus, steroids), Ménière (hours, hearing loss, tinnitus, fullness — salt restriction, diuretic). Central: vertical/direction-changing nystagmus, gait ataxia, other brainstem signs, HINTS exam — MRI for posterior stroke.</div></div>
+      <div class="mk-item"><span class="n">17</span><div><b>Head trauma.</b> Canadian CT Head Rule / PECARN for imaging. Epidural: lucid interval, lens-shaped, middle meningeal artery — emergent evacuation. Subdural: crescent, elderly/alcohol/anticoagulated, can be chronic. Concussion: no same-day return to play, graded return; second-impact syndrome. Elevated ICP: head up, hyperventilate briefly, hypertonic saline/mannitol, neurosurgery.</div></div>
+      <div class="mk-item"><span class="n">18</span><div><b>CNS infections.</b> Bacterial meningitis: ceftriaxone + vancomycin (+ ampicillin for Listeria extremes of age) + dexamethasone; LP unless focal deficit/papilledema/immunocompromised (CT first). HSV encephalitis: fever, temporal lobe, RBCs in CSF → IV acyclovir immediately. Brain abscess: ring-enhancing, from sinus/dental/endocarditis → drain + antibiotics.</div></div>
+      <div class="mk-item"><span class="n">19</span><div><b>ALS & muscle disease.</b> ALS: upper AND lower motor neuron signs (fasciculations + hyperreflexia), no sensory loss, bulbar onset possible; riluzole, edaravone, supportive. Duchenne: boy <5, Gower sign, calf pseudohypertrophy, dystrophin absent, CK ↑↑. Polymyositis/dermatomyositis: proximal weakness, CK ↑, heliotrope rash/Gottron papules — steroids, screen for malignancy.</div></div>
+      <div class="mk-item"><span class="n">20</span><div><b>Coma & brain death.</b> Coma workup: glucose, naloxone, thiamine, CT; pupils (pinpoint = opioids/pontine; fixed dilated = herniation/anticholinergic); posturing (decorticate = above red nucleus, decerebrate = brainstem). Uncal herniation: ipsilateral CN III palsy then contralateral weakness. Brain death: irreversible cause, no confounders, absent brainstem reflexes, positive apnea test.</div></div>
+  </div>
+  <div class="mk-foot">Neurology · PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH</div>
+</div></section>
+
+<section class="section"><div class="wrap"><div class="section-head"><span class="eyebrow">Want the full version?</span><h2>Test your skills, then go deeper.</h2><p>The <a href="pa-board-questions.html" style="color:var(--blue);font-weight:600">diagnostic and question banks</a> score you across every system. Each syllabus under Curriculum carries the algorithms, tables, and board-style questions behind these twenty lines.</p></div></div></section>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="index.html#top">
+    <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="8" stroke="#79a0f3" stroke-width="2.4"/><path d="M14 20h12M20 14v12" stroke="#79a0f3" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="t">PA <b>Clinical</b> Bootcamp</span>
+  </a>
+  <div class="links">
+    <a href="index.html#about">About</a><a href="index.html#bootcamp">Bootcamp</a><a href="index.html#programs">Services</a><a href="index.html#tools">Tools</a><a href="index.html#contact">Contact</a>
+  </div>
+  <div class="legal">© <span id="yr"></span> PA Clinical Bootcamp · Rajiv Choudhary, MD, MPH. Educational services. Not affiliated with the NCCPA; PANCE and PANRE are marks of their respective owners. <a href="privacy.html" style="color:inherit;text-decoration:underline">Privacy &amp; analytics</a></div>
+</div></footer>
+
+<script>
+/* =================================================================
+   EDIT YOUR DETAILS HERE
+   ================================================================= */
+const CONTACT_EMAIL  = "lilymedicalcareinc@gmail.com";  // your real email
+const PHONE          = "";                               // e.g. "(714) 555-0123" — leave "" to hide the phone row
+const LOCATION       = "Orange County, California";
+const DIAGNOSTIC_URL = "./pa-board-questions.html";  // unified question bank (pre-assessment, timed, tutor, adaptive)
+const VIGNETTE_URL   = "./pa-board-questions.html";  // vignettes merged into the question bank as MCQs
+/* ================================================================= */
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+// contact (email)
+document.querySelectorAll(".js-contact").forEach(a=>a.setAttribute("href","#contact"));
+const mailto = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Bootcamp inquiry — paclinicalbootcamp.com");
+document.querySelectorAll(".js-email").forEach(a=>a.setAttribute("href",mailto));
+const ce=document.getElementById("c-email"); if(ce) ce.textContent=CONTACT_EMAIL;
+const cl=document.getElementById("c-loc"); if(cl) cl.textContent=LOCATION;
+
+// phone (hide row if empty)
+const cp=document.getElementById("c-phone");
+document.querySelectorAll(".js-phone").forEach(a=>{
+  if(PHONE){ a.setAttribute("href","tel:"+PHONE.replace(/[^0-9+]/g,"")); if(cp) cp.textContent=PHONE; }
+  else { a.style.display="none"; }
+});
+
+// tool links
+document.querySelectorAll(".js-diagnostic").forEach(a=>a.setAttribute("href",DIAGNOSTIC_URL));
+document.querySelectorAll(".js-vignette").forEach(a=>a.setAttribute("href",VIGNETTE_URL));
+</script>
+<script>
+function ddToggle(btn,e){ if(e){e.stopPropagation();e.preventDefault();} var dd=btn.closest('.nav-dd'); var open=dd.classList.toggle('open'); btn.setAttribute('aria-expanded',open?'true':'false'); }
+document.addEventListener('click',function(e){ document.querySelectorAll('.nav-dd.open').forEach(function(dd){ if(!dd.contains(e.target)) dd.classList.remove('open'); }); });
+</script>
+<script>function navToggle(btn){var n=btn.closest(".nav,.site-nav,.xsite");if(!n)return;var o=n.classList.toggle("open");btn.setAttribute("aria-expanded",o?"true":"false");}</script>
+<script>
+(function(){
+  var f=document.getElementById("contact-form"); if(!f) return;
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var st=document.getElementById("cf-status"), btn=document.getElementById("cf-send");
+    if(f.querySelector('[name=_honey]') && f.querySelector('[name=_honey]').value){ return; }
+    st.className="cf-status"; st.textContent="Sending…"; btn.disabled=true;
+    fetch(f.action,{method:"POST",body:new FormData(f),headers:{"Accept":"application/json"}})
+      .then(function(r){return r.json();})
+      .then(function(d){
+        if(d && (d.success==="true"||d.success===true)){ st.className="cf-status ok"; st.textContent="Thanks — your message was sent. Dr. Choudhary will get back to you soon."; f.reset(); if(window.track)track("contact_submit",{label:"success"}); }
+        else { st.className="cf-status err"; st.textContent="Message received an error — please email lilymedicalcareinc@gmail.com directly."; if(window.track)track("contact_submit",{label:"error"}); }
+        btn.disabled=false;
+      })
+      .catch(function(){ st.className="cf-status err"; st.textContent="Couldn’t send right now — please email lilymedicalcareinc@gmail.com directly."; btn.disabled=false; if(window.track)track("contact_submit",{label:"error"}); });
+  });
+})();
+</script>
+</body>
+</html>
