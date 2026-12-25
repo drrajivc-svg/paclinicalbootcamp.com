@@ -2798,7 +2798,7 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
         <text x="30" y="480" font-family="Sora, sans-serif" font-size="10.4" font-weight="700" fill="var(--amber,#B87333)">The bundle branches are the high-speed highways from the bundle of His to the ventricles.</text>
       </svg>
       </div>
-      <details class="ecgfig-ft"><summary><b>The mnemonic, and why it works</b><span class="ft-more">80-word note</span></summary><div class="ft-body"><b>MaRRoW</b> for RBBB: an <b>M</b> in V1 (the rSR′ rabbit ears) and a <b>W</b> in V6. <b>WiLLiaM</b> for LBBB: a <b>W</b> in V1 and an <b>M</b> in V6. The shapes follow the physiology — the blocked ventricle depolarizes late, so its wall pulls the terminal QRS toward whichever lead overlies it. Clinically the two are not equals: isolated RBBB is common in healthy hearts, while LBBB implies structural disease, obscures ischemia, and when new alongside ischemic symptoms is a STEMI-equivalent.</div></details>
+      <details class="ecgfig-ft"><summary><b>The mnemonic, and why it works</b><span class="ft-more">80-word note</span></summary><div class="ft-body"><b>MaRRoW</b> for RBBB: an <b>M</b> in V1 (the rSR′ rabbit ears) and a <b>W</b> in V6. <b>WiLLiaM</b> for LBBB: a <b>W</b> in V1 and an <b>M</b> in V6. The shapes follow the physiology — the blocked ventricle depolarizes late, so its wall pulls the terminal QRS toward whichever lead overlies it. Clinically the two are not equals: isolated RBBB is common in healthy hearts, while LBBB implies structural disease, obscures ischemia, and when new alongside ischemic symptoms calls for the <b>modified Sgarbossa criteria</b>.</div></details>
     </div>
 
     <h4>Fascicular blocks</h4>
@@ -3163,7 +3163,7 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
     <ul><li><b>Failure to capture</b> — spike present, no complex follows.</li><li><b>Undersensing</b> — spikes fire despite native beats (doesn't "see" them).</li><li><b>Oversensing</b> — inappropriately inhibited by T waves / myopotentials → pauses.</li><li><b>Failure to pace</b> — no spike when one is needed.</li></ul>
 
     <h4>Ambulatory monitoring (match duration to symptom frequency)</h4>
-    <div class="kvs"><span class="kv"><b>Holter</b> 24–48 h</span><span class="kv"><b>Event recorder</b> 2–4 wk</span><span class="kv"><b>MCT</b> ~30 d</span><span class="kv"><b>Loop recorder</b> up to 3 yr</span></div>    <div class="pearl warn"><b>Don't miss</b> New LBBB + ischemic symptoms = STEMI-equivalent → <b>Sgarbossa</b>. And AFib in WPW: <b>avoid AV-nodal blockers</b> (adenosine, verapamil, β-blockers, digoxin) — they can accelerate conduction down the pathway into VF. Use procainamide or cardioversion.</div>
+    <div class="kvs"><span class="kv"><b>Holter</b> 24–48 h</span><span class="kv"><b>Event recorder</b> 2–4 wk</span><span class="kv"><b>MCT</b> ~30 d</span><span class="kv"><b>Loop recorder</b> up to 3 yr</span></div>    <div class="pearl warn"><b>Don't miss</b> New LBBB + ischemic symptoms → apply <b>modified Sgarbossa</b>; positive or unstable → cath lab. New LBBB alone is not a STEMI equivalent. And AFib in WPW: <b>avoid AV-nodal blockers</b> (adenosine, verapamil, β-blockers, digoxin) — they can accelerate conduction down the pathway into VF. Use procainamide or cardioversion.</div>
     <div class="pearl"><b>Board tip</b> A paced rhythm looks like LBBB — use modified Sgarbossa to find a STEMI hiding inside it. Treat computer/AI reads as a first pass: they miss subtle STEMI and over-call artifact.</div>
 
   <div class="ix">
@@ -5253,7 +5253,7 @@ details.ix-rev[open]>summary::before{transform:rotate(90deg);}
     <div class="hy-h">Can't-miss moves</div><div class="hy-sub">Pattern → the action</div>
     <ul>
       <li><b>Inferior STEMI</b> <span class="arr">→</span> V4R before nitrates (RV infarct)</li>
-      <li><b>New LBBB + ischemic pain</b> <span class="arr">→</span> Sgarbossa; STEMI-equivalent</li>
+      <li><b>New LBBB + ischemic pain</b> <span class="arr">→</span> modified Sgarbossa; positive or unstable = cath lab</li>
       <li><b>AFib + WPW</b> <span class="arr">→</span> procainamide / cardiovert; no AV-nodal blockers</li>
       <li><b>Torsades</b> <span class="arr">→</span> IV magnesium</li>
       <li><b>Mobitz II / complete block</b> <span class="arr">→</span> pacing</li>
@@ -6111,7 +6111,7 @@ const MNEMONICS = {
   'afib': "Irregularly irregular, no P waves in sight. The atria fibrillate day and night. Rate control, anticoagulation, CHA-2-DS-2-VASc guides the decision. DOACs preferred over warfarin.",
   'chb': "P waves march — QRS doesn't follow. Complete divorce between atria and ventricle. The atria beat at seventy five, the ventricles escape at thirty five. Pacemaker required, no exceptions.",
   'rbbb': "W-I-R-R-O-W: In RBBB, M-shape in V1 like a rabbit with two ears — R, S, R-prime. W-shape in V6 with a wide slurred S wave. May be normal in young patients.",
-  'lbbb': "William MarRow: In LBBB, W in V1 — a deep QS pattern. M in V6 — a broad notched R wave. Always pathologic. New LBBB plus chest pain equals STEMI equivalent. Activate the cath lab.",
+  'lbbb': "William MarRow: In LBBB, W in V1 — a deep QS pattern. M in V6 — a broad notched R wave. Always pathologic. New LBBB plus chest pain: apply Sgarbossa. If it is positive, or the patient is unstable, activate the cath lab.",
   'alternans': "The heart swings in its fluid sea — tall, short, tall, short, alternately. Electrical alternans plus sinus tachycardia equals tamponade until proven otherwise. Never give furosemide. Give fluids, then pericardiocentesis."
 };
 

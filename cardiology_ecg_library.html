@@ -262,7 +262,7 @@ body{font-family:'DM Sans',sans-serif;background:#ECEEF3;color:#0A0F1A;font-size
   </div>
   <div class="trap-strip">
     <div class="trap-label">⚑ Board Trap</div>
-    <b>New LBBB + chest pain = STEMI equivalent</b> — treat as anterior STEMI. Sgarbossa criteria (concordant STE ≥1mm, discordant STE ≥5mm, or concordant ST depression in V1-V3) confirm occlusion in LBBB. Cath lab now.
+    <b>New LBBB alone is not a STEMI equivalent.</b> With ischemic symptoms, apply the modified Sgarbossa criteria (see the LBBB card below). Criteria met, or the patient is unstable → cath lab now. Criteria not met and stable → serial ECGs and troponins.
   </div>
   <div class="findings">
     <div class="finding"><div class="finding-label">STE Location</div><div class="finding-val">V1, V2, V3, V4</div></div>
@@ -523,7 +523,7 @@ body{font-family:'DM Sans',sans-serif;background:#ECEEF3;color:#0A0F1A;font-size
     <div class="ecg-card-meta">
       <div class="ecg-badge badge-block">Bundle Branch Block · LBBB</div>
       <div class="ecg-card-title">Left Bundle Branch Block — Broad R in V6, QS in V1</div>
-      <div class="ecg-card-sub">QRS ≥120ms · Broad notched R in V5-V6 · QS or rS in V1 · New LBBB + chest pain = STEMI equivalent</div>
+      <div class="ecg-card-sub">QRS ≥120ms · Broad notched R in V5-V6 · QS or rS in V1 · New LBBB + chest pain → apply Sgarbossa</div>
     </div>
     <div class="ecg-actions">
       <button class="audio-btn" onclick="speakMnemonic('lbbb')"><span class="icon">🔊</span> Hear Mnemonic</button>
@@ -552,13 +552,13 @@ body{font-family:'DM Sans',sans-serif;background:#ECEEF3;color:#0A0F1A;font-size
   </div>
   <div class="trap-strip">
     <div class="trap-label">⚑ Board Trap</div>
-    <b>New LBBB + ischemic symptoms = STEMI equivalent — activate cath lab.</b> Sgarbossa criteria: (1) Concordant STE ≥1mm in any lead, (2) Concordant ST depression ≥1mm in V1-V3, (3) Discordant STE ≥5mm (modified: ratio-based). ST changes in LBBB are expected to be discordant (opposite QRS) — concordant ST changes = ischemia.
+    <b>New LBBB alone is no longer a STEMI equivalent</b> — older sources still teach the old rule. With ischemic symptoms, apply the modified Sgarbossa criteria; any one is positive: (1) Concordant STE ≥1mm in any lead, (2) Concordant ST depression ≥1mm in V1-V3, (3) Discordant STE ≥1mm that is ≥25% of the preceding S-wave depth (the original rule used ≥5mm). Positive, or unstable → activate the cath lab. ST changes in LBBB are expected to be discordant (opposite QRS) — concordant ST changes = ischemia.
   </div>
   <div class="findings">
     <div class="finding"><div class="finding-label">V1 Pattern</div><div class="finding-label" style="font-size:13px;color:var(--navy);font-weight:600;margin-top:2px;">QS complex (W-shape)</div></div>
     <div class="finding green"><div class="finding-label">V5–V6 Pattern</div><div class="finding-val">Broad notched R (M-shape)</div></div>
     <div class="finding navy"><div class="finding-label">Always</div><div class="finding-val">Pathologic — find the cause</div></div>
-    <div class="finding amber"><div class="finding-label">+ Symptoms</div><div class="finding-val">New LBBB = STEMI equivalent</div></div>
+    <div class="finding amber"><div class="finding-label">+ Symptoms</div><div class="finding-val">Sgarbossa positive or unstable → cath lab</div></div>
   </div>
 </div>
 
@@ -1299,7 +1299,7 @@ const MNEMONICS = {
   'afib': "Irregularly irregular, no P waves in sight. The atria fibrillate day and night. Rate control, anticoagulation, CHA-2-DS-2-VASc guides the decision. DOACs preferred over warfarin.",
   'chb': "P waves march — QRS doesn't follow. Complete divorce between atria and ventricle. The atria beat at seventy five, the ventricles escape at thirty five. Pacemaker required, no exceptions.",
   'rbbb': "W-I-R-R-O-W: In RBBB, M-shape in V1 like a rabbit with two ears — R, S, R-prime. W-shape in V6 with a wide slurred S wave. May be normal in young patients.",
-  'lbbb': "William MarRow: In LBBB, W in V1 — a deep QS pattern. M in V6 — a broad notched R wave. Always pathologic. New LBBB plus chest pain equals STEMI equivalent. Activate the cath lab.",
+  'lbbb': "William MarRow: In LBBB, W in V1 — a deep QS pattern. M in V6 — a broad notched R wave. Always pathologic. New LBBB plus chest pain: apply Sgarbossa. If it is positive, or the patient is unstable, activate the cath lab.",
   'alternans': "The heart swings in its fluid sea — tall, short, tall, short, alternately. Electrical alternans plus sinus tachycardia equals tamponade until proven otherwise. Never give furosemide. Give fluids, then pericardiocentesis."
 };
 
