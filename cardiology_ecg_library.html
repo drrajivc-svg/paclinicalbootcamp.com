@@ -1269,7 +1269,7 @@ function stopAnim(canvasId) {
 function toggleAnim(containerId) {
   const container = document.getElementById(containerId);
   const canvasId = containerId.replace('anim-','canvas-');
-  const btn = container.previousElementSibling.querySelector('.anim-btn');
+  const btn = container.parentElement.querySelector('.anim-btn');
   
   if (container.classList.contains('anim-hidden')) {
     container.classList.remove('anim-hidden');

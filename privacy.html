@@ -342,10 +342,7 @@ header.hero, .hero {
         <a href="id_bootcamp_syllabus_v8.html">Infectious Disease</a>
         <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
         <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
-        <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
-        <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
         <a href="pa-neuro-bootcamp-syllabus.html">Neurology</a>
-        <a href="pance_strategy_syllabus.html">Board Strategy</a>
         <a href="pance_strategy_syllabus.html">Board Strategy</a>
       </div>
     </div>
@@ -353,13 +350,13 @@ header.hero, .hero {
     <a class="btn blue js-contact" href="index.html#contact">Get in touch</a>
   </div>
 </div></nav>
-<header class="mk-hero"><div class="wrap"><span class="eyebrow">Privacy &amp; Analytics</span><h1>What this site collects, and why.</h1><p>Short version: aggregate, anonymized usage only. No accounts, no selling of data, nothing tied to you as a person.</p></div></header>
+<header class="mk-hero"><div class="wrap"><span class="eyebrow">Privacy &amp; Analytics</span><h1>What this site collects, and why.</h1><p>Short version: site usage is measured in aggregate, and nothing is sold. There are no accounts. Test results go to your instructor with the name you type.</p></div></header>
 <section class="section"><div class="wrap" style="max-width:760px">
-  <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">Analytics</h2><p>This site uses <b>Google Analytics</b> and <b>Microsoft Clarity</b> to understand how it is used in aggregate — which pages are viewed, which links are clicked, roughly where visitors come from, and what devices they use. These tools set cookies or similar identifiers in your browser to distinguish sessions. The data is anonymized and used only to improve the site and the bootcamp materials.</p></div>
-  <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">What is not collected</h2><p>The syllabi, question banks, and must-knows require no account or login. Answers you submit inside the question banks stay in your browser unless a live-session mode is explicitly enabled during a bootcamp. No personal data is sold or shared with advertisers.</p></div>
+  <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">Analytics</h2><p>This site uses <b>Google Analytics</b> to understand how it is used in aggregate — which pages are viewed, which links are clicked, roughly where visitors come from, and what devices they use. It sets cookies or similar identifiers in your browser to distinguish sessions. The data is used only to improve the site and the bootcamp materials.</p></div>
+  <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">Question banks and test results</h2><p>The syllabi and must-knows can be read without an account. The question bank asks for your name. When you finish a test, the name you typed, your score, the time you took, the topics you missed and your results by category are sent to a Google Sheet for your instructor. Pre- and post-rotation tests on the diagnostic page work the same way. Your test history is also saved in your own browser. During a live class session, your poll answers are sent to a shared class tally. No personal data is sold or shared with advertisers.</p></div>
   <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">Contact form</h2><p>Messages sent through the contact form go to my email so I can reply. They are not used for marketing lists.</p></div>
   <div class="section-head" style="text-align:left;margin:0 0 22px"><h2 style="font-size:24px">Your choices</h2><p>You can block analytics with a browser extension or your browser’s tracking-protection settings; the site works the same either way. Questions or a request to delete a message you sent: <a href="index.html#contact" style="color:var(--blue);font-weight:600">contact me</a>.</p></div>
-  <p style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mist-dim)">Last updated September 2026</p>
+  <p style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--mist-dim)">Last updated December 2026</p>
 </div></section>
 <footer class="foot"><div class="wrap">
   <a class="brand" href="index.html#top">
@@ -387,7 +384,7 @@ const VIGNETTE_URL   = "./pa-board-questions.html";  // vignettes merged into th
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 // contact (email)
-document.querySelectorAll(".js-contact").forEach(a=>a.setAttribute("href","#contact"));
+document.querySelectorAll(".js-contact").forEach(a=>a.setAttribute("href","index.html#contact"));
 const mailto = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Bootcamp inquiry — paclinicalbootcamp.com");
 document.querySelectorAll(".js-email").forEach(a=>a.setAttribute("href",mailto));
 const ce=document.getElementById("c-email"); if(ce) ce.textContent=CONTACT_EMAIL;

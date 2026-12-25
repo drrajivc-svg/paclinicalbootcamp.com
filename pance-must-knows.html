@@ -342,10 +342,7 @@ header.hero, .hero {
         <a href="id_bootcamp_syllabus_v8.html">Infectious Disease</a>
         <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
         <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
-        <a href="nephro_bootcamp_syllabus_v1.html">Nephrology</a>
-        <a href="endocrinology_bootcamp_syllabus_v1.html">Endocrinology</a>
         <a href="pa-neuro-bootcamp-syllabus.html">Neurology</a>
-        <a href="pance_strategy_syllabus.html">Board Strategy</a>
         <a href="pance_strategy_syllabus.html">Board Strategy</a>
       </div>
     </div>
@@ -564,7 +561,7 @@ const VIGNETTE_URL   = "./pa-board-questions.html";  // vignettes merged into th
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 // contact (email)
-document.querySelectorAll(".js-contact").forEach(a=>a.setAttribute("href","#contact"));
+document.querySelectorAll(".js-contact").forEach(a=>a.setAttribute("href","index.html#contact"));
 const mailto = "mailto:"+CONTACT_EMAIL+"?subject="+encodeURIComponent("Bootcamp inquiry — paclinicalbootcamp.com");
 document.querySelectorAll(".js-email").forEach(a=>a.setAttribute("href",mailto));
 const ce=document.getElementById("c-email"); if(ce) ce.textContent=CONTACT_EMAIL;

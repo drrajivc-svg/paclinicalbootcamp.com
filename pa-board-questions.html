@@ -49,6 +49,22 @@ a{text-decoration:none;color:inherit}
 .nav-dd-menu a{display:block;padding:8px 14px;border-radius:8px;font-family:var(--disp);font-size:13px;color:var(--mist)!important;transition:.15s}
 .nav-dd-menu a:hover{background:rgba(255,255,255,.08);color:#fff!important}
 .nav-dd-eyebrow{font-family:var(--mono);font-size:9.5px;letter-spacing:2px;text-transform:uppercase;color:#8294b5;padding:4px 14px 8px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:4px}
+.nav-burger{display:none;flex-direction:column;justify-content:center;gap:5px;width:42px;height:42px;background:none;border:none;cursor:pointer;padding:9px;flex:none}
+.nav-burger span{display:block;height:2px;width:100%;background:#fff;border-radius:2px;transition:.22s}
+.nav.open .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav.open .nav-burger span:nth-child(2){opacity:0}
+.nav.open .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:800px){
+  .nav-burger{display:flex}
+  .nav-links{position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0b1a35;border-bottom:1px solid rgba(255,255,255,.12);padding:6px 0;display:none;box-shadow:0 22px 44px rgba(0,0,0,.45);max-height:calc(100vh - 64px);overflow:auto}
+  .nav.open .nav-links{display:flex}
+  .nav-links>a{padding:13px 24px;font-size:15px;border-bottom:1px solid rgba(255,255,255,.05)}
+  .nav-links>a.nav-cta{margin:12px 24px;padding:13px 24px;font-size:15px!important;text-align:center;border:none}
+  .nav-dd-btn{width:100%;justify-content:space-between;padding:13px 24px;font-size:15px}
+  .nav-dd-menu{position:static;transform:none;border:none;box-shadow:none;border-radius:0;background:rgba(255,255,255,.03);padding:0}
+  .nav-dd-menu a{padding:11px 24px 11px 42px;font-size:14px}
+  .nav-dd-eyebrow{padding:9px 24px 4px}
+}
 
 /* ── SCREENS ── */
 .screen{display:none;min-height:calc(100vh - 64px)}
@@ -555,6 +571,7 @@ a{text-decoration:none;color:inherit}
       <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="6" width="28" height="28" rx="8" stroke="#79a0f3" stroke-width="2.4"/><path d="M14 20h12M20 14v12" stroke="#79a0f3" stroke-width="2.4" stroke-linecap="round"/></svg>
       <span class="nav-brand-t">PA <b>Clinical</b> Bootcamp</span>
     </a>
+    <button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false" onclick="var o=this.closest('.nav').classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
     <div class="nav-links">
       <a href="index.html#bootcamp">The Bootcamp</a>
       <a href="pance-must-knows.html">20 Must-Knows</a>
@@ -585,7 +602,7 @@ a{text-decoration:none;color:inherit}
     <div class="builder-hero-inner">
       <div class="builder-eyebrow">PA Clinical Bootcamp</div>
       <h1>Board Question Bank</h1>
-      <p>202 PANCE-style questions across all systems — including 100 standard board questions, 82 clinical vignette-style questions, and 20 focused UTI questions converted from our clinical vignette library. Build a custom test or use a preset. Results sent to your instructor automatically.</p>
+      <p>202 PANCE-style questions across five systems (Cardiology, Pulmonary, GI &amp; Hepatology, Infectious Disease, and Neurology) — including 100 standard board questions, 82 clinical vignette-style questions, and 20 focused UTI questions converted from our clinical vignette library. Build a custom test or use a preset. Results sent to your instructor automatically.</p>
     </div>
   </div>
 
